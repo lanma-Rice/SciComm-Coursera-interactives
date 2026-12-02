@@ -535,6 +535,8 @@ body {
   width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--teal-dark); color: var(--white);
   display: flex; align-items: center; justify-content: center; font-size: .85rem; font-family: var(--font-head);
 }
+.sc-timeline li { display: flex; flex-direction: column; gap: .4rem; padding: .6rem .8rem .75rem; }
+.sc-timeline .sc-tl-icon { color: var(--teal-dark); flex: none; margin-left: 2.1rem; }
 .sc-pyramid { display: grid; gap: .35rem; max-width: 520px; margin: .5rem 0 1rem; }
 .sc-pyramid > div { padding: .6rem .9rem; border-radius: 10px; color: var(--ink); }
 .sc-pyramid .l1 { background: var(--teal-tint); width: 100%; border: 2px solid var(--teal-dark); }

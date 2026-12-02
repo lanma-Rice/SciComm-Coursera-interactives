@@ -7,12 +7,11 @@ window.LECTURE = {
       title: "Activity 1: Complete the embargo timeline",
       meta: "Optional · About 1–2 minutes",
       instructions: "A study will be published in one week, and its press release is embargoed. Complete the timeline by choosing what happens at each point. Use each choice once.",
-      figure: "<ol class=\"sc-timeline\" aria-label=\"Timeline points, in order\"><li>1 week before</li><li>Journalists prepare</li><li>Embargo lifts</li><li>Publication day</li></ol>",
+      figure: "<ol class=\"sc-timeline\" aria-label=\"Timeline points, in order\"><li><svg class=\"sc-tl-icon\" viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 7 9-7\"/></svg><span>1 week before</span></li><li><svg class=\"sc-tl-icon\" viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20l1-4L16 5l3 3L8 19z\"/><path d=\"M14 7l3 3\"/></svg><span>Journalists prepare</span></li><li><svg class=\"sc-tl-icon\" viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 0 1 7.5-2\"/></svg><span>Embargo lifts</span></li><li><svg class=\"sc-tl-icon\" viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 4h11v16H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1z\"/><path d=\"M16 8h4v10a2 2 0 0 1-2 2\"/><path d=\"M8 8h5M8 12h5M8 16h3\"/></svg><span>Publication day</span></li></ol>",
       steps: [{
         type: "match",
         selectLabel: "What happens",
-        shuffleOptions: false,
-        options: ["Embargoed press release sent", "Research, interviews, writing", "Info can be shared publicly", "News story released"],
+        options: ["Info can be shared publicly", "Embargoed press release sent", "News story released", "Research, interviews, writing"],
         retryFeedback: "Follow the timeline from first to last. What has to happen first so that stories are ready on publication day?",
         items: [
           { text: "Point 1: 1 week before", answer: "Embargoed press release sent", feedback: "An embargoed release usually goes out about a week early. That gives journalists time to decide whether to cover the story." },
