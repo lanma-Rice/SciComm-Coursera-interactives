@@ -34,6 +34,7 @@ window.LECTURE = {
       meta: "Optional · About 1–2 minutes",
       steps: [{
         type: "multi",
+        context: "<p>News stories follow the inverted pyramid: the most important information comes first and the least important comes last.</p><div class=\"sc-pyramid\" role=\"img\" aria-label=\"Inverted pyramid, from top to bottom: most important information, supporting details, background.\"><div class=\"l1\"><strong>Most important information</strong>Who, what, when, where, why it matters</div><div class=\"l2\"><strong>Supporting details</strong>Data, examples, quotes</div><div class=\"l3\"><strong>Background</strong>Context readers can do without</div></div>",
         instructions: "The editor says this story is two paragraphs too long for the page. Choose the two paragraphs to cut so readers still get the story.",
         prompt: "Select the two paragraphs to cut",
         retryFeedback: "Which two paragraphs would readers miss least? Think about where background goes in a news story.",
@@ -46,7 +47,7 @@ window.LECTURE = {
           { text: "5. Rooftop gardens have become more common in the city over the past decade.", correct: true, feedback: "Background is the least essential information and belongs last." },
           { text: "6. Wild bees pollinate many native plants.", correct: true, feedback: "The story still makes sense without it." }
         ],
-        reveal: "<h3 class=\"sc-step-heading\">The inverted pyramid</h3><div class=\"sc-pyramid\"><div class=\"l1\"><strong>Most important information</strong>Paragraphs 1 and 2</div><div class=\"l2\"><strong>Supporting details</strong>Paragraphs 3 and 4</div><div class=\"l3\"><strong>Background</strong>Paragraphs 5 and 6</div></div><p>The inverted pyramid puts the most important information first and background last, so an editor can cut from the end without losing the story.</p>"
+        reveal: "<h3 class=\"sc-step-heading\">How this story fits the pyramid</h3><p>Paragraphs 1 and 2 are the most important information, 3 and 4 are supporting details, and 5 and 6 are background. An editor can cut from the end without losing the story.</p>"
       }],
       completion: "<p>Put the most important information first. Background goes last, where it can be cut without losing the story.</p>"
     },
