@@ -56,7 +56,6 @@ window.CATALOG =
     },
     {
       "id": "c2",
-      "footer": "Fundamentals of Science Writing",
       "number": 2,
       "title": "Fundamentals of Science Writing",
       "modules": [
