@@ -762,7 +762,13 @@
         done: function () {
           if (done) return;
           done = true;
-          if (reveal) reveal.hidden = false;
+          if (reveal) {
+            reveal.hidden = false;
+            // Tell screen reader users that new content appeared (after the "Correct" feedback is read).
+            var rh = reveal.querySelector("h3");
+            var rmsg = "More information has appeared below" + (rh ? ": " + rh.textContent : ".");
+            window.setTimeout(function () { announce(rmsg); }, 1500);
+          }
           remaining -= 1;
           if (remaining === 0 && complete) { complete.hidden = false; complete.focus(); }
         }

@@ -2,7 +2,7 @@
 /* Jargon decision flowchart. blank = true hides the four outcomes. */
 function jargonFlow(blank) {
   var o = blank ? ["?", "?", "?", "?"] : ["Use it", "Use plain language instead", "Define it once, then use it consistently", "Explain the idea without the jargon"];
-  function out(t) { return "<span class=\"sc-flow-out" + (blank ? " is-blank" : "") + "\">" + t + "</span>"; }
+  function out(t) { return blank ? "<span class=\"sc-flow-out is-blank\"><span aria-hidden=\"true\">?</span><span class=\"sr-only\">blank, fill in below</span></span>" : "<span class=\"sc-flow-out\">" + t + "</span>"; }
   return "<ol class=\"sc-flow\" aria-label=\"Jargon decision flowchart\">" +
     "<li><p class=\"sc-flow-q\"><b>1</b> Will my audience already know this term?</p><ul><li><span class=\"sc-flow-tag\">Yes</span> " + out(o[0]) + "</li><li><span class=\"sc-flow-tag\">No</span> Go to question 2</li></ul></li>" +
     "<li><p class=\"sc-flow-q\"><b>2</b> Is the term essential to my goal?</p><ul><li><span class=\"sc-flow-tag\">No</span> " + out(o[1]) + "</li><li><span class=\"sc-flow-tag\">Yes</span> Go to question 3</li></ul></li>" +
