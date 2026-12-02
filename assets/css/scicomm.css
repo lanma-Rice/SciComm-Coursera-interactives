@@ -575,3 +575,13 @@ body {
 /* Long dropdown choices must never push the page wider than the screen */
 .sc-select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
 .sc-item, .sc-item-text { min-width: 0; }
+
+/* Sample email frame (used in 2.3) */
+.sc-email { border: 1px solid var(--line, #c9d4dc); border-radius: var(--radius); background: var(--white); margin: .5rem 0 1rem; overflow: hidden; }
+.sc-email-head { margin: 0; padding: .6rem .9rem; background: var(--teal-tint); border-bottom: 1px solid var(--line, #c9d4dc); display: grid; gap: .2rem; }
+.sc-email-head > div { display: flex; gap: .5rem; flex-wrap: wrap; }
+.sc-email-head dt { font-weight: 700; margin: 0; }
+.sc-email-head dd { margin: 0; }
+.sc-email-body { padding: .8rem .9rem; }
+.sc-email-body p { margin: 0 0 .7rem; }
+.sc-email-body p:last-child { margin-bottom: 0; }

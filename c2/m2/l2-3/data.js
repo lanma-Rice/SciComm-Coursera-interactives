@@ -6,7 +6,8 @@ window.LECTURE = {
     {
       title: "Activity 1: Label the pitch",
       meta: "Optional · About 3 minutes · Labeling",
-      instructions: "Here are four parts of a pitch to a features editor. Choose the label that describes what each part does. You can try again as often as you like.",
+      instructions: "Read this pitch email to a features editor. Then choose the label that describes what each part does. You can try again as often as you like.",
+      context: "<div class=\"sc-email\" role=\"group\" aria-label=\"Sample pitch email\"><dl class=\"sc-email-head\"><div><dt>To:</dt><dd>Dana Alvarez, Features Editor</dd></div><div><dt>Subject:</dt><dd>Pitch: How urban trees cool our cities</dd></div></dl><div class=\"sc-email-body\"><p>Dear Ms. Alvarez,</p><p>Urban trees can be a powerful, low-cost defense against extreme heat—and new research shows their cooling effect may be even greater than we thought.</p><p>I’d like to write a 1,800-word feature on how urban trees reduce city temperatures, with a focus on new findings about which tree types and designs are most effective.</p><p>I’ve already been in contact with two researchers and a city urban-forestry planner. I plan to interview them and visit a recent planting site.</p><p>I’m a science writer with a background in environmental science, and I’ve written for National Geographic and The Atlantic (links below).</p><p>Thank you for considering it.</p><p>Best,<br>Maya Chen</p></div></div>",
       steps: [{
         type: "label",
         labels: ["Hook", "Explains the story and approach", "Reporting plan and contacts", "Why I’m the right writer"],
