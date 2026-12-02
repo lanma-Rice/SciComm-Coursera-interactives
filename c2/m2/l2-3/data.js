@@ -27,7 +27,9 @@ window.LECTURE = {
       context: "<p>You want to pitch a longer, in-depth feature on how urban trees affect heat in cities to a science magazine. You have read the magazine and found that it published “How Urban Trees Cool City Streets” recently.</p>",
       steps: [
         {
-          type: "choice", heading: "Step 1", prompt: "What should you do about the recent story?",
+          type: "choice", heading: "Step 1",
+          context: "<div class='sc-compare'><figure><img src='img/recent-story.png' alt='Recent story card: How Urban Trees Cool City Streets, over a photo of a tree-lined city street' width='760' height='629'></figure><span class='sc-compare-arrow' aria-hidden='true'>&rarr;</span><figure><img src='img/fresh-angle.png' alt='Fresh angle card: Who Gets the Shade? Urban Trees and Heat Inequality, over a heat map of a city where some blocks are hotter and some cooler' width='760' height='576'></figure></div>",
+          prompt: "What should you do about the recent story?",
           retryFeedback: "Think about what the editor already knows, and what you can offer that is new.",
           options: [
             { text: "Pitch your idea and say in the pitch that you know about the recent story and why your angle is a fresh take (for example, who gets shade and who does not).", correct: true, feedback: "Acknowledging the recent story shows you know the magazine, and a fresh angle gives the editor a reason to say yes." },

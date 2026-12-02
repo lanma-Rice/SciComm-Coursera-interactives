@@ -29,6 +29,7 @@ window.LECTURE = {
         ]
       }, {
         type: "match", heading: "Step 2: Use the flowchart",
+        reveal: "<h3 class='sc-step-heading'>Define once, then use it</h3><div class='sc-ba'><div class='sc-ba-col'><p class='sc-ba-h'>Before: repeating a long phrase</p><ol><li>The International Space Station orbits Earth at about 400 km altitude.</li><li>Scientists on the International Space Station conduct experiments in microgravity.</li><li>Resupply missions keep the International Space Station stocked with food and equipment.</li></ol></div><div class='sc-ba-col sc-ba-after'><p class='sc-ba-h'>After: define once, then use it</p><ol><li>The International Space Station (ISS) orbits Earth at about 400 km altitude.</li><li>Scientists on the ISS conduct experiments in microgravity.</li><li>Resupply missions keep the ISS stocked with food and equipment.</li></ol></div></div>",
         context: "<p>You are writing a popular science article for general adult readers. Match each term to the best way to handle it.</p>" + jargonFlow(false),
         selectLabel: "Best way to handle it",
         options: ["Use it as it is", "Explain it in plain words", "Define it once, then use it consistently"],

@@ -19,6 +19,7 @@ window.LECTURE = {
         {
           type: "choice", heading: "Step 2",
           prompt: "Your next piece is a light-hearted piece about the physics of your morning coffee. Which opening shows the tone?",
+          reveal: "<h3 class='sc-step-heading'>Three tones for a hook</h3><ul class='sc-tones'><li><img src='img/tone-serious.png' alt='' width='266' height='147'><strong>Serious</strong><span>“As the planet warms, the rules of life on Earth are being rewritten.”</span></li><li><img src='img/tone-light.png' alt='' width='263' height='147'><strong>Light-hearted</strong><span>“Your coffee cup contains more physics than you might think.”</span></li><li><img src='img/tone-vivid.png' alt='' width='671' height='438'><strong>Vivid</strong><span>“A single drop of seawater teems with a hidden universe.”</span></li></ul><p>Match the tone of your hook to the tone of your piece.</p>",
           retryFeedback: "Read each opening for its tone as well as its subject.",
           options: [
             { text: "As the planet warms, the rules of life on Earth are being rewritten.", feedback: "A good hook, but it sets a different tone and subject. Readers start forming an impression of you and your writing from the first sentence." },

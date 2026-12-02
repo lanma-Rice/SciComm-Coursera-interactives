@@ -29,10 +29,11 @@ window.LECTURE = {
     {
       title: "Activity 2: Stuck in the catch-22",
       meta: "Optional · About 3 minutes · Two short steps",
-      context: "<p>You have written a great pitch for a popular science magazine. The editor replies that they would like to see examples of your published work. You have none.</p>",
+      context: "<p>You have written a great pitch for a popular science magazine. The editor replies that they would like to see examples of your published work. You have none.</p><div class='sc-loop' role='img' aria-label='The catch-22: to get published you need published clips, and to get published clips you need to get published.'><span class='sc-loop-box'>Get published</span><span class='sc-loop-arrows' aria-hidden='true'>&#8644;</span><span class='sc-loop-box'>Need published clips</span></div><p class='sc-loop-label'>The publishing catch-22</p>",
       steps: [
         {
           type: "choice", heading: "Step 1", prompt: "What is a good next step?",
+          reveal: "<h3 class='sc-step-heading'>The way out</h3><div class='sc-loop'><span class='sc-loop-box'>A first article, anywhere</span><span class='sc-loop-arrows' aria-hidden='true'>&rarr;</span><span class='sc-loop-box'>Build your portfolio</span></div>",
           retryFeedback: "You often need to be published to get published. How do you get out of that loop?",
           options: [
             { text: "Start publishing wherever you can, such as a student newspaper, a blog or a newsletter, and use those pieces as your clips.", correct: true, feedback: "It doesn’t matter if the publication is not prestigious, and even if only a few people read it. Editors mostly want to see that you write well and can structure an article. Your clips can also support a future book proposal." },

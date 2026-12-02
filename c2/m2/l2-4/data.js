@@ -6,6 +6,7 @@ window.LECTURE = {
       title: "Activity 1: Choose the route",
       meta: "Optional · About 3 minutes · Matching",
       instructions: "<span class=\"sc-fictional\">Fictional authors</span> Four first-time authors each have a different goal for their book. Match each author to the route that fits best.",
+      figure: "<p class='sc-covers-label'>Routes to publication</p><ul class='sc-tree'><li><strong>Self-publishing</strong> You keep control and publish on your own.</li><li><strong>Traditional publishing</strong> A publisher edits, produces and distributes your book.<ul><li><strong>Academic press</strong> Focuses on scholarly, research-based books.</li><li><strong>Trade publisher</strong> Focuses on a broader reader audience.</li></ul></li><li><strong>Literary agent</strong> Sits between you and publishers: shapes your proposal, sends it to publishers and negotiates the contract.</li></ul>",
       steps: [{
         type: "match",
         selectLabel: "Best-fit route",
@@ -32,6 +33,7 @@ window.LECTURE = {
           { id: "aco", label: "Annotated chapter outline" }, { id: "fmt", label: "Format" }, { id: "bio", label: "Author bio, platform and marketing" }
         ],
         retryFeedback: "That excerpt belongs in another section. Ask what the section is for, then try again. Your correct placements are saved.",
+        reveal: "<h3 class='sc-step-heading'>What each section does</h3><ol class='sc-sections'><li><strong>Overview</strong> Showcases your writing in about 5,000 words, catches an editor’s attention and gets them excited.</li><li><strong>Comparable books</strong> Shows where your book fits in the market.</li><li><strong>Table of contents</strong> Lists the chapters and where they start.</li><li><strong>Annotated chapter outline</strong> Describes what each chapter does.</li><li><strong>Format</strong> Length, visuals and timeline.</li><li><strong>Author bio, platform and marketing</strong> Who you are and how you will help promote the book.</li></ol>",
         cards: [
           { category: "ov", text: "An opening of about 5,000 words that shows the author’s writing style and gets an editor excited", feedback: "Overview: show, don’t just tell." },
           { category: "cb", text: "Meridian Science House, 2022: a short description, and how my book is similar and different", feedback: "Comparable books show the editor where your book fits in the market." },

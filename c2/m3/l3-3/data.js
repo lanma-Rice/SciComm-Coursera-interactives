@@ -53,6 +53,7 @@ window.LECTURE = {
       steps: [
         {
           type: "sort", heading: "Round 1: Mitochondria", poolLabel: "Sentences",
+          reveal: "<h3 class='sc-step-heading'>The mitochondria ABT</h3><div class='sc-abt'><figure><img src='img/abt-and.png' alt='AND: Mitochondria produce energy and have their own DNA. Illustration of a mitochondrion releasing ATP.' width='520' height='569'></figure><span aria-hidden='true'>&rarr;</span><figure><img src='img/abt-but.png' alt='BUT: They can no longer live independently. Illustration of a mitochondrion with a prohibited sign over it.' width='520' height='575'></figure><span aria-hidden='true'>&rarr;</span><figure><img src='img/abt-therefore.png' alt='THEREFORE: Our energy comes from an ancient microbial partnership. Illustration of an ancient bacterium plus a future mitochondrion becoming a human cell.' width='520' height='569'></figure></div><p>Something AND something, BUT something else, THEREFORE…</p>",
           categories: [{ id: "and", label: "AND (establish the situation)" }, { id: "but", label: "BUT (introduce the tension)" }, { id: "so", label: "THEREFORE (show the result)" }],
           retryFeedback: "Not that slot. AND sets the scene, BUT introduces a complication, and THEREFORE tells us what follows. Your correct placements are saved.",
           cards: [
