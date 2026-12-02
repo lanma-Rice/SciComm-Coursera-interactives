@@ -25,10 +25,20 @@ window.LECTURE = {
     },
     {
       title: "Activity 2: What can go wrong?",
-      meta: "Optional · About 3 minutes · Matching",
-      instructions: "<span class=\"sc-fictional\">Fictional situations</span> Match each situation to the AI limitation it shows.",
+      meta: "Optional · About 4 minutes · Two steps",
+      instructions: "<span class=\"sc-fictional\">Fictional situations</span> First, look at an AI answer. Then match each situation to the AI limitation it shows.",
       steps: [{
-        type: "match",
+        type: "choice", heading: "Step 1: Look at an AI answer",
+        context: "<div class=\"sc-ai\" role=\"group\" aria-label=\"Mock AI chat\"><p class=\"sc-ai-q\"><span>You</span>Find research on how highway noise affects bird behavior.</p><div class=\"sc-ai-a\"><span>AI</span><div><p>Here are some results:</p><ol><li>Smith &amp; Lee, 2021</li><li>Johnson &amp; Lee, 2020</li><li>Green et al., 2019</li><li>Brown &amp; Lee, 1965</li></ol></div></div></div><p>One of these four results is made up. Each one is formatted like a real citation.</p>",
+        prompt: "What is the best way to find out which result is made up?",
+        retryFeedback: "Think about how convincing a made-up result can look. What would you check it against?",
+        options: [
+          { text: "Trust the first results on the list and check only the last one.", feedback: "Position in a list says nothing about whether a result is real. Made-up results can appear anywhere." },
+          { text: "Look for the one that sounds least familiar.", feedback: "Real studies can sound unfamiliar to you, and made-up ones are written to sound plausible. Familiarity isn’t a test." },
+          { text: "Look up each result in a library database or on the journal’s website.", correct: true, feedback: "Made-up results look just as convincing as real ones, so each one has to be checked against the original source." }
+        ]
+      }, {
+        type: "match", heading: "Step 2: Match the limitation",
         selectLabel: "Limitation",
         options: [
           "Hallucination: it can make up things that aren’t true",

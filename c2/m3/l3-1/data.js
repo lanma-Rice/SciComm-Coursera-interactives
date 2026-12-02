@@ -26,7 +26,7 @@ window.LECTURE = {
     {
       title: "Activity 2: Same topic, different readers",
       meta: "Optional · About 3 minutes · Three short steps",
-      context: "<p>You are writing a short piece about a child’s vaccination visit. Your readers differ, and so should the piece.</p>",
+      context: "<p>You are writing a short piece about a child’s vaccination visit. Your readers differ, and so should the piece.</p><div class=\"sc-readers\"><div class=\"sc-reader\"><svg viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg><div><strong>Readers A</strong><span>Already comfortable with vaccines</span></div></div><span class=\"sc-vs\" aria-hidden=\"true\">vs</span><div class=\"sc-reader\"><svg viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8\"/><path d=\"M12 17h.01\"/></svg><div><strong>Readers B</strong><span>Have questions about safety</span></div></div></div>",
       steps: [
         {
           type: "choice", heading: "Step 1",

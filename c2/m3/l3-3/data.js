@@ -1,14 +1,39 @@
 /* Course 2 · Module 3 · Lecture 3.3: Telling a Story */
+/* Narrative arc figure: numbered points on a rising-and-falling line. */
+function arcFigure(named) {
+  var names = ["Exposition", "Action begins", "Conflict", "Climax", "Resolution"];
+  var pts = [[34,138],[112,104],[188,66],[252,24],[386,124]];
+  var label = "Narrative arc. A line rises from point 1 on the left, through points 2 and 3, to a peak at point 4, then falls to point 5 on the right.";
+  var svg = "<svg class=\"sc-arc-svg\" viewBox=\"0 0 420 170\" role=\"img\" aria-label=\"" + label + "\" focusable=\"false\"><polyline points=\"" +
+    pts.map(function (p) { return p.join(","); }).join(" ") + "\" fill=\"none\" stroke=\"#1a6677\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>" +
+    pts.map(function (p, i) { return "<circle cx=\"" + p[0] + "\" cy=\"" + p[1] + "\" r=\"16\" fill=\"#0e2841\"/><text x=\"" + p[0] + "\" y=\"" + (p[1] + 6) + "\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#ffffff\" font-family=\"Montserrat, sans-serif\">" + (i + 1) + "</text>"; }).join("") + "</svg>";
+  var legend = named ? "<ol class=\"sc-arc-legend\">" + names.map(function (n) { return "<li>" + n + "</li>"; }).join("") + "</ol>" : "";
+  return "<div class=\"sc-arc\">" + svg + legend + "</div>";
+}
 window.LECTURE = {
   id: "c2/m3/l3-3",
   intro: "<span class=\"sc-fictional\">Fictional examples</span> The stories and facts in these activities are written for practice.",
   activities: [
     {
       title: "Activity 1: Find the narrative arc",
-      meta: "Optional · About 3 minutes · Labeling",
-      instructions: "Here are five moments from a short story about a researcher, in jumbled order. Label each moment with the stage of the narrative arc it belongs to. You can try again as often as you like.",
+      meta: "Optional · About 4 minutes · Two steps",
+      instructions: "Every story follows an arc. First, complete the arc. Then use it to label five moments from a short story. You can try again as often as you like.",
       steps: [{
-        type: "label",
+        type: "match", heading: "Step 1: Complete the arc",
+        context: arcFigure(false),
+        selectLabel: "Stage",
+        options: ["Exposition", "Action begins", "Conflict", "Climax", "Resolution"],
+        retryFeedback: "Not that stage. Follow the arc from left to right: set the scene, start the action, build tension, reach the peak, then wrap up. Your correct matches are saved.",
+        items: [
+          { text: "Point 1: meet the characters and the premise", answer: "Exposition", feedback: "Exposition sets the scene." },
+          { text: "Point 2: something sets the story in motion", answer: "Action begins", feedback: "The action begins when something sets the story in motion." },
+          { text: "Point 3: tension builds", answer: "Conflict", feedback: "Conflict is where tension builds as obstacles appear." },
+          { text: "Point 4: the pivotal moment", answer: "Climax", feedback: "The climax is the peak of the arc." },
+          { text: "Point 5: what happens in the end", answer: "Resolution", feedback: "The resolution is what happens in the end." }
+        ]
+      }, {
+        type: "label", heading: "Step 2: Label the story",
+        context: "<p>Here are five moments from a short story about a researcher, in jumbled order. Label each one with its stage of the arc.</p>" + arcFigure(true),
         labels: ["Exposition", "Action begins", "Conflict", "Climax", "Resolution"],
         retryFeedback: "Not quite. Ask what this moment does for the story: does it set the scene, start the action, build tension, deliver the pivotal moment, or wrap things up? Your correct labels are saved.",
         items: [
