@@ -658,3 +658,4 @@ body {
 .sc-loop-box { background: var(--teal-tint); border: 2px solid var(--teal-dark); border-radius: 10px; padding: .5rem .9rem; font-weight: 700; text-align: center; }
 .sc-loop-arrows { font-size: 1.6rem; font-weight: 700; color: var(--teal-dark); }
 .sc-loop-label { text-align: center; font-weight: 600; margin: 0 0 1rem; }
+.sc-timeline--plain li { display: block; padding: .7rem .8rem .7rem 2.6rem; }

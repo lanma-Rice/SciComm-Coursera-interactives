@@ -40,7 +40,8 @@ window.LECTURE = {
           segments: ["Science writing can help build trust by showing ", { label: "Choose the missing words", options: [
             { text: "how we know what we know", correct: true, feedback: "Explaining the process behind a finding helps readers see how scientists reached it. That makes science more transparent and builds trust." },
             { text: "only the final conclusions", feedback: "Which choice would help readers see how a conclusion was reached, not just what it is?" }
-          ]}, "."]
+          ]}, "."],
+          reveal: "<h3 class='sc-step-heading'>How we know what we know</h3><ol class='sc-timeline sc-timeline--plain' aria-label='The process of science, in order'><li>Question</li><li>Research</li><li>Evidence</li><li>Conclusion</li></ol><p>Showing this process, not only the conclusion, makes science more transparent.</p>"
         }
       ],
       completion: "<p>Good science writing explains clearly, keeps readers interested, and shows the thinking behind the science.</p>"
