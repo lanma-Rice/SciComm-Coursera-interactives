@@ -7,6 +7,7 @@ window.LECTURE = {
       title: "Activity 1: Scientific writing or science writing?",
       meta: "Optional · About 1 minute · Sorting",
       instructions: "Both kinds of writing are about science. Sort each example by <strong>who it is written for</strong>: Scientific Writing (for experts) or Science Writing (for non-experts).",
+      figure: "<p class='sc-covers-label'>Same topic, two voices</p><div class='sc-voices'><figure><img src='img/scientific-writing.png' alt='First page of a journal article titled CRISPR-Cas9–Mediated Gene Editing Enhances Drought Tolerance in Rice, with an abstract, a bar chart and a reference list' width='684' height='613'><figcaption>Scientific writing: for specialists</figcaption></figure><figure><img src='img/science-writing.png' alt='Magazine article titled A Small Edit. A Big Impact. Helping Rice Thrive in a Drier World, with a large photo of a farmer in a rice field and a short list of key points' width='694' height='613'><figcaption>Science writing: for everyone</figcaption></figure></div>",
       steps: [{
         type: "sort",
         poolLabel: "Examples",
@@ -33,7 +34,8 @@ window.LECTURE = {
           segments: ["To draw readers in, science writing can use ", { label: "Choose the missing words", options: [
             { text: "emotion, such as humor or drama", correct: true, feedback: "Science writing should engage readers. It can be entertaining, amusing, dramatic or even sad, which is not usually the goal when scientists write for each other." },
             { text: "only neutral, emotion-free wording", feedback: "Think about writing for a broad audience. Does it only need to be understandable, or should it also make readers want to keep reading?" }
-          ]}, "."]
+          ]}, "."],
+          reveal: "<h3 class='sc-step-heading'>Ways to bring emotion in</h3><div class='sc-emotions'><img src='img/emotions.png' alt='Four illustrated readers holding books, labeled Entertaining, Amusing, Dramatic and Sad' width='1000' height='366'></div>"
         },
         {
           type: "fill", heading: "2. Building trust",

@@ -659,3 +659,15 @@ body {
 .sc-loop-arrows { font-size: 1.6rem; font-weight: 700; color: var(--teal-dark); }
 .sc-loop-label { text-align: center; font-weight: 600; margin: 0 0 1rem; }
 .sc-timeline--plain li { display: block; padding: .7rem .8rem .7rem 2.6rem; }
+
+/* Batch 3 visuals (1.1, 4.1) */
+.sc-voices { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .8rem; margin: 0 0 1rem; }
+.sc-voices figure { margin: 0; background: var(--white); border: 1px solid var(--line, #c9d4dc); border-radius: var(--radius); padding: .5rem; text-align: center; }
+.sc-voices img { display: block; width: 100%; height: auto; max-width: 340px; margin: 0 auto .4rem; }
+.sc-voices figcaption { font-weight: 600; }
+.sc-emotions { background: var(--navy, #0e2841); border-radius: var(--radius); padding: .6rem; margin: .5rem 0 1rem; }
+.sc-emotions img { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; }
+.sc-tool { background: var(--white); border: 1px solid var(--line, #c9d4dc); border-radius: var(--radius); padding: .6rem .8rem; margin: .5rem 0; }
+.sc-tool p { margin: 0 0 .5rem; }
+.sc-tool img { display: block; width: 100%; height: auto; }
+.sc-tool-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .8rem; }
