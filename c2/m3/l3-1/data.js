@@ -1,6 +1,65 @@
-/* Course 2 · Module 3 · Lecture 3.1: Knowing Your Audience
-   Titles come from assets/js/catalog.js. Add activities below (see README for each type's fields). */
+/* Course 2 · Module 3 · Lecture 3.1: Knowing Your Audience */
 window.LECTURE = {
   id: "c2/m3/l3-1",
-  activities: []
+  activities: [
+    {
+      title: "Activity 1: Match the topic to the outlet",
+      meta: "Optional · About 2 minutes · Matching",
+      instructions: "Each topic below is best aimed at one outlet. Match each topic to the outlet that would reach the right readers. You can try again as many times as you like; your correct matches stay in place.",
+      steps: [{
+        type: "match",
+        selectLabel: "Best outlet",
+        options: [
+          "An astronomy website or general science publication",
+          "A local newspaper or local publication where the plant has been introduced",
+          "An op-ed page or other high-profile publication"
+        ],
+        retryFeedback: "Not the best fit. Ask who needs to read this, and where those people already look. Your correct matches are saved.",
+        items: [
+          { text: "A new discovery in planetary science", answer: "An astronomy website or general science publication", feedback: "You reach astronomy and science enthusiasts." },
+          { text: "A new invasive plant that gardeners should watch for", answer: "A local newspaper or local publication where the plant has been introduced", feedback: "Readers in the region where the plant has arrived are the ones who need to watch for it: local residents and gardeners." },
+          { text: "A policy issue you want policymakers to act on", answer: "An op-ed page or other high-profile publication", feedback: "A high-profile page reaches policymakers and concerned citizens." }
+        ]
+      }],
+      completion: "<p>Narrowing down your audience helps you decide where to publish. Sometimes it works the other way too: if you are offered a chance to write for a publication, find out who reads it.</p>"
+    },
+    {
+      title: "Activity 2: Same topic, different readers",
+      meta: "Optional · About 3 minutes · Three short steps",
+      context: "<p>You are writing a short piece about a child’s vaccination visit. Your readers differ, and so should the piece.</p>",
+      steps: [
+        {
+          type: "choice", heading: "Step 1",
+          prompt: "Your readers are already comfortable with vaccines. Which version fits them best?",
+          retryFeedback: "Think about what these readers already know and what they want from the piece.",
+          options: [
+            { text: "Vaccines are safe, effective, and a normal part of growing up. Questions? Talk to your healthcare team.", correct: true, feedback: "Short and reassuring respects what they already know." },
+            { text: "How was it tested? Tested in multiple places with thousands of participants. Monitored for safety and effectiveness. Tracked after approval through national safety systems. Serious side effects are very rare.", feedback: "This detail is not wrong, but for readers who are already comfortable it can feel boring and unnecessary." }
+          ]
+        },
+        {
+          type: "choice", heading: "Step 2",
+          prompt: "Now your readers have questions about vaccine safety. Which version fits them best?",
+          retryFeedback: "Think about what these readers want to know.",
+          options: [
+            { text: "Vaccines are safe, effective, and a normal part of growing up. Questions? Talk to your healthcare team.", feedback: "It is friendly, but it does not answer their questions." },
+            { text: "How was it tested? Tested in multiple places with thousands of participants. Monitored for safety and effectiveness. Tracked after approval through national safety systems. Serious side effects are very rare.", correct: true, feedback: "For readers with safety concerns, the testing details are important and of real interest." }
+          ]
+        },
+        {
+          type: "multi", heading: "Step 3",
+          instructions: "Your readers are general adults. You want to mention hypertension.",
+          prompt: "Select every good way to handle the term.",
+          retryFeedback: "Would a general reader know this term? Check each option again.",
+          correctFeedback: "When in doubt, use plain language or explain a term the first time you use it. Don’t assume your readers know it. The same goes for acronyms.",
+          options: [
+            { text: "Use plain language: high blood pressure", correct: true, feedback: "Plain language works for general readers." },
+            { text: "Define it the first time you use it: a condition in which blood pressure stays higher than normal over time", correct: true, feedback: "Defining a term on first use helps readers who haven’t met it." },
+            { text: "Use hypertension on its own, because it is the medical term", feedback: "Don’t assume your readers know it." }
+          ]
+        }
+      ],
+      completion: "<p>The same topic can need different detail and different words for different readers. Think about what your audience knows and how interested they are.</p>"
+    }
+  ]
 };

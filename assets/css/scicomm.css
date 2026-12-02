@@ -493,3 +493,83 @@ body {
 .sc-dial-needle { transform-box: view-box; transform-origin: 100px 100px; transition: transform .6s ease; }
 @media (prefers-reduced-motion: reduce) { .sc-dial-needle { transition: none; } }
 @media (max-width: 520px) { .sc-dial-row { flex-direction: column; align-items: stretch; } .sc-dial { align-self: center; } }
+
+/* ==========================================================================
+   Put-in-order step
+   ========================================================================== */
+.sc-btn--small { font-size: .8rem; padding: .3rem .8rem; }
+.sc-btn:disabled { opacity: .5; cursor: default; }
+.sc-order { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.sc-order-item {
+  display: grid; grid-template-columns: auto 1fr auto; gap: .75rem; align-items: center;
+  border: 2px solid var(--line); border-radius: var(--radius); padding: .65rem .9rem; background: var(--white);
+}
+.sc-order-item.is-correct { border-color: var(--green); background: var(--green-tint); }
+.sc-order-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--teal-dark); color: var(--white);
+  font-family: var(--font-head); font-weight: 700; font-size: .9rem;
+}
+.sc-order-body { min-width: 0; }
+.sc-order-text { margin: 0; }
+.sc-order-fb { margin: .35rem 0 0; font-size: .9rem; color: var(--ink-soft); }
+.sc-order-fb strong { color: var(--green); font-family: var(--font-head); }
+.sc-order-btns { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: flex-end; }
+.sc-order-mark { color: var(--green); font-weight: 700; font-size: .85rem; white-space: nowrap; }
+@media (max-width: 560px) {
+  .sc-order-item { grid-template-columns: auto 1fr; }
+  .sc-order-btns, .sc-order-mark { grid-column: 1 / -1; justify-content: flex-start; }
+}
+
+/* ==========================================================================
+   Simple figures (timeline, pyramid) built in HTML so they stay readable at any size
+   ========================================================================== */
+.sc-timeline { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .6rem; counter-reset: tl; }
+.sc-timeline li {
+  counter-increment: tl; position: relative;
+  background: var(--teal-tint); border-radius: var(--radius); padding: .7rem .8rem .7rem 2.6rem; font-weight: 600; color: var(--ink);
+}
+.sc-timeline li::before {
+  content: counter(tl); position: absolute; left: .7rem; top: .6rem;
+  width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--teal-dark); color: var(--white);
+  display: flex; align-items: center; justify-content: center; font-size: .85rem; font-family: var(--font-head);
+}
+.sc-pyramid { display: grid; gap: .35rem; max-width: 520px; margin: .5rem 0 1rem; }
+.sc-pyramid > div { padding: .6rem .9rem; border-radius: 10px; color: var(--ink); }
+.sc-pyramid .l1 { background: var(--teal-tint); width: 100%; border: 2px solid var(--teal-dark); }
+.sc-pyramid .l2 { background: var(--sky-tint); width: 72%; margin-inline: auto; border: 2px solid var(--teal-dark); }
+.sc-pyramid .l3 { background: var(--white); width: 44%; min-width: 150px; margin-inline: auto; border: 2px solid var(--teal-dark); }
+.sc-pyramid strong { display: block; font-family: var(--font-head); }
+.sc-checklist { margin: .5rem 0; padding-left: 1.2rem; }
+
+/* ==========================================================================
+   Course 2 theme: dark navy and teal from the SciComm_C2 lecture slides, Montserrat type
+   ========================================================================== */
+.theme-c2 {
+  --navy: #0e2841;
+  --teal: #1a6677;
+  --teal-dark: #0e2841;
+  --teal-tint: #e6f5f3;
+  --sky: #0e2841;
+  --sky-tint: #eef8f7;
+  --font-body: "Montserrat", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+.theme-c2 body, body.theme-c2 { font-size: 16px; line-height: 1.6; }
+.theme-c2 .sc-header { color: var(--navy); }
+.theme-c2 .sc-hero { background: var(--navy); }
+.theme-c2 .sc-hero h1 { color: var(--white); text-transform: uppercase; letter-spacing: .03em; }
+.theme-c2 .sc-eyebrow { color: #4dd8d2; }
+.theme-c2 .sc-hero p { color: var(--white); }
+.theme-c2 .sc-hero .sc-tag { background: #4dd8d2; color: var(--navy); }
+.theme-c2 .sc-hero .sc-viewlink { color: var(--white); }
+.theme-c2 .sc-activity > h2 { color: var(--navy); }
+.theme-c2 .sc-btn { border-color: var(--teal); color: var(--teal); }
+.theme-c2 .sc-btn--primary { background: var(--teal); color: var(--white); }
+.theme-c2 .sc-btn--primary:hover { background: var(--navy); border-color: var(--navy); }
+.theme-c2 .sc-order-num { background: var(--navy); }
+.theme-c2 .sc-timeline li::before { background: var(--navy); }
+
+/* Long dropdown choices must never push the page wider than the screen */
+.sc-select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+.sc-item, .sc-item-text { min-width: 0; }

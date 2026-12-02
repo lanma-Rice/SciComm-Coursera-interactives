@@ -13,6 +13,7 @@
      revise     click a highlighted phrase and choose a replacement
      multi      select all that apply, then check
      number     type a number, then check
+     order      put cards in order with Move up / Move down
    An activity written with a top-level "type" (older data.js files) is
    treated as a single step of that type.
 
@@ -631,9 +632,96 @@
     return wrap;
   }
 
+  // ---------- ORDER (put items in order with Move up / Move down) ----------
+  // cfg.items = cards listed in the CORRECT order: { text | html, feedback }.
+  // They are shuffled for the learner. Cards that are in the right place after "Check order"
+  // lock in place; the rest can be moved until the whole sequence is right.
+
+  function stepOrder(cfg, ctx) {
+    var n = cfg.items.length;
+    var seq = shuffle(cfg.items.map(function (_, i) { return i; }));
+    var guard = 0;
+    while (n > 1 && guard++ < 20 && seq.every(function (v, i) { return v === i; })) seq = shuffle(seq);
+    var locked = {};
+    var wrap = el("div", { class: "sc-step-body" });
+    var list = el("ol", { class: "sc-order" });
+    var fb = el("div", { class: "sc-feedback", role: "status" });
+    var check = el("button", { type: "button", class: "sc-btn sc-btn--primary", text: "Check order" });
+    wrap.appendChild(el("p", { class: "sc-meta", text: "Use the Move up and Move down buttons to put the cards in order, then check." }));
+    wrap.appendChild(list);
+    wrap.appendChild(el("div", { class: "sc-toolbar" }, [check]));
+    wrap.appendChild(fb);
+
+    function plain(i) { var it = cfg.items[i]; return it.text || stripTags(it.html); }
+
+    function render(focusIdx, focusDir) {
+      list.textContent = "";
+      var focusNode = null;
+      seq.forEach(function (idx, pos) {
+        var it = cfg.items[idx];
+        var isLocked = !!locked[idx];
+        var up = el("button", {
+          type: "button", class: "sc-btn sc-btn--small", text: "Move up",
+          "aria-label": "Move up: " + plain(idx).slice(0, 80)
+        });
+        var down = el("button", {
+          type: "button", class: "sc-btn sc-btn--small", text: "Move down",
+          "aria-label": "Move down: " + plain(idx).slice(0, 80)
+        });
+        function canMove(dir) {
+          var j = pos + dir;
+          while (j >= 0 && j < n && locked[seq[j]]) j += dir;
+          return j >= 0 && j < n ? j : -1;
+        }
+        up.disabled = isLocked || canMove(-1) < 0;
+        down.disabled = isLocked || canMove(1) < 0;
+        up.addEventListener("click", function () { move(pos, -1, idx); });
+        down.addEventListener("click", function () { move(pos, 1, idx); });
+        var li = el("li", { class: "sc-order-item" + (isLocked ? " is-correct" : "") }, [
+          el("span", { class: "sc-order-num", text: String(pos + 1) }),
+          el("div", { class: "sc-order-body" }, [
+            el("p", { class: "sc-order-text", html: it.html || null, text: it.html ? null : it.text }),
+            isLocked ? el("p", { class: "sc-order-fb" }, [el("strong", { text: "Correct. " }), it.feedback || ""]) : null
+          ]),
+          isLocked ? el("span", { class: "sc-order-mark", text: "✓ In place" }) : el("div", { class: "sc-order-btns" }, [up, down])
+        ]);
+        list.appendChild(li);
+        if (idx === focusIdx) focusNode = focusDir > 0 ? (down.disabled ? up : down) : (up.disabled ? down : up);
+      });
+      if (focusNode && !focusNode.disabled) focusNode.focus();
+    }
+
+    function move(pos, dir, idx) {
+      var j = pos + dir;
+      while (j >= 0 && j < n && locked[seq[j]]) j += dir;
+      if (j < 0 || j >= n) return;
+      var t = seq[pos]; seq[pos] = seq[j]; seq[j] = t;
+      render(idx, dir);
+      ctx.announce("Moved to position " + (j + 1) + " of " + n + ".");
+    }
+
+    check.addEventListener("click", function () {
+      var right = 0;
+      seq.forEach(function (idx, pos) { if (idx === pos) { locked[idx] = true; right++; } });
+      render();
+      if (right === n) {
+        check.disabled = true;
+        correctFb(fb, cfg.correctFeedback || "All " + n + " are in the right order.");
+        ctx.announce("Correct. All " + n + " are in the right order.");
+        ctx.done();
+      } else {
+        var msg = right + " of " + n + " are in the right place. " + (cfg.retryFeedback || "Rearrange the others and check again.");
+        retryFb(fb, msg);
+        ctx.announce("Not quite. " + msg);
+      }
+    });
+    render();
+    return wrap;
+  }
+
   var STEPS = {
     sort: stepSort, label: stepLabel, choice: stepChoice, match: stepMatch, fill: stepFill,
-    highlight: stepHighlight, revise: stepRevise, multi: stepMulti, number: stepNumber
+    highlight: stepHighlight, revise: stepRevise, multi: stepMulti, number: stepNumber, order: stepOrder
   };
 
   // ---------- ACTIVITY ----------
@@ -784,6 +872,16 @@
           return el("p", null, [el("strong", { text: (o.correct ? "Select: " : "Don’t select: ") }), o.text + ". " + (o.feedback || "")]);
         }))];
     },
+    order: function (s) {
+      var shown = s.items.map(function (_, i) { return s.items[(i + 2) % s.items.length]; });
+      return [
+        el("p", { class: "sc-text-label", text: "Put these in order" }),
+        el("ul", { class: "sc-text-list" }, shown.map(function (it) { return el("li", { text: it.text || stripTags(it.html) }); })),
+        answer([el("ol", { class: "sc-text-list" }, s.items.map(function (it) {
+          return el("li", null, [it.text || stripTags(it.html), it.feedback ? el("em", { text: " — " + it.feedback }) : null]);
+        }))].concat([fbp(s.correctFeedback)]))
+      ];
+    },
     number: function (s) {
       return [el("p", { class: "sc-text-sentence", text: stripTags(s.before) + " ____ " + stripTags(s.after || "") }),
         answer([ans("Answer:", String(s.answer)), fbp(s.correctFeedback)])];
@@ -839,6 +937,7 @@
     var lectureTitle = "Lecture " + meta.lecture.number + ": " + meta.lecture.title;
     document.title = lectureTitle + (textView ? " | Text version" : " | Practice");
 
+    document.body.classList.add("theme-" + meta.course.id);
     var root = document.getElementById("app");
     var header = el("header", { class: "sc-header" }, [
       el("span", { html: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="4" cy="4" r="3" fill="#196787"/><circle cx="10" cy="10" r="3" fill="#86bbdb"/></svg>' }),

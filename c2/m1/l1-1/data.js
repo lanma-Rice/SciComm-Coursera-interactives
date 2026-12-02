@@ -1,6 +1,49 @@
 /* Course 2 · Module 1 · Lecture 1.1: What Is Science Writing?
-   Titles come from assets/js/catalog.js. Add activities below (see README for each type's fields). */
+   Source: Course II Ungraded Assessments doc. */
 window.LECTURE = {
   id: "c2/m1/l1-1",
-  activities: []
+  activities: [
+    {
+      title: "Activity 1: Scientific writing or science writing?",
+      meta: "Optional · About 1 minute · Sorting",
+      instructions: "Both kinds of writing are about science. Sort each example by <strong>who it is written for</strong>: Scientific Writing (for experts) or Science Writing (for non-experts).",
+      steps: [{
+        type: "sort",
+        poolLabel: "Examples",
+        categories: [{ id: "sci", label: "Scientific Writing (for experts)" }, { id: "pop", label: "Science Writing (for non-experts)" }],
+        retryFeedback: "All six examples are about science. Look at who the intended readers are, not the topic.",
+        cards: [
+          { category: "sci", text: "A research article reporting results to other scientists in the same field", feedback: "Written for experts who share the field’s background and terminology." },
+          { category: "sci", text: "A grant proposal reviewed by specialists", feedback: "Grant proposals are written for subject-matter experts, so this is scientific writing." },
+          { category: "sci", text: "A technical memo describing lab methods to colleagues", feedback: "Colleagues share the technical background, so the memo doesn’t need to translate it." },
+          { category: "pop", text: "A newspaper article explaining a new discovery to general readers", feedback: "It takes specialized knowledge and explains it for people who aren’t experts." },
+          { category: "pop", text: "A blog post about a research project, written for curious non-specialists", feedback: "Any writing about science aimed at someone other than another scientist counts, including blogs." },
+          { category: "pop", text: "A popular science book about how the brain forms memories", feedback: "Books count too, not only articles." }
+        ]
+      }],
+      completion: "<p>The difference is the audience. Scientific writing is for experts. Science writing makes science understandable and engaging for everyone else.</p>"
+    },
+    {
+      title: "Activity 2: Beyond translation",
+      meta: "Optional · About 30 seconds · Dropdowns",
+      instructions: "Choose the words that make each statement accurate.",
+      steps: [
+        {
+          type: "fill", heading: "1. Drawing readers in",
+          segments: ["To draw readers in, science writing can use ", { label: "Choose the missing words", options: [
+            { text: "emotion, such as humor or drama", correct: true, feedback: "Science writing should engage readers. It can be entertaining, amusing, dramatic or even sad, which is not usually the goal when scientists write for each other." },
+            { text: "only neutral, emotion-free wording", feedback: "Think about writing for a broad audience. Does it only need to be understandable, or should it also make readers want to keep reading?" }
+          ]}, "."]
+        },
+        {
+          type: "fill", heading: "2. Building trust",
+          segments: ["Science writing can help build trust by showing ", { label: "Choose the missing words", options: [
+            { text: "how we know what we know", correct: true, feedback: "Explaining the process behind a finding helps readers see how scientists reached it. That makes science more transparent and builds trust." },
+            { text: "only the final conclusions", feedback: "Which choice would help readers see how a conclusion was reached, not just what it is?" }
+          ]}, "."]
+        }
+      ],
+      completion: "<p>Good science writing explains clearly, keeps readers interested, and shows the thinking behind the science.</p>"
+    }
+  ]
 };

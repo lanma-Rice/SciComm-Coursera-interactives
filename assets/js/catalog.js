@@ -60,27 +60,27 @@ window.CATALOG =
       "title": "Fundamentals of Science Writing",
       "modules": [
         { "id": "m1", "number": 1, "title": "What Science Writing Is and Core Moves", "lectures": [
-          { "id": "l1-1", "number": "1.1", "video": "A01", "status": "todo", "title": "What Is Science Writing?" },
-          { "id": "l1-2", "number": "1.2", "video": "A02", "status": "todo", "title": "How to Write an Op-Ed" },
-          { "id": "l1-3", "number": "1.3", "video": "A03", "status": "todo", "title": "Press Releases" },
-          { "id": "l1-4", "number": "1.4", "video": "A04", "status": "todo", "title": "Writing Science News" }
+          { "id": "l1-1", "number": "1.1", "video": "A01", "status": "ready", "title": "What Is Science Writing?" },
+          { "id": "l1-2", "number": "1.2", "video": "A02", "status": "ready", "title": "How to Write an Op-Ed" },
+          { "id": "l1-3", "number": "1.3", "video": "A03", "status": "ready", "title": "Press Releases" },
+          { "id": "l1-4", "number": "1.4", "video": "A04", "status": "ready", "title": "Writing Science News" }
         ]},
         { "id": "m2", "number": 2, "title": "Short-Form and Timely Formats", "lectures": [
-          { "id": "l2-1", "number": "2.1", "video": "B01", "status": "todo", "title": "Short-Form Writing: Blogs, Newsletters, and Social Media Posts" },
-          { "id": "l2-2", "number": "2.2", "video": "B02", "status": "todo", "title": "Social Media" },
-          { "id": "l2-3", "number": "2.3", "video": "B03", "status": "todo", "title": "Writing for Magazines" },
-          { "id": "l2-4", "number": "2.4", "video": "B04", "status": "todo", "title": "Writing a Book" }
+          { "id": "l2-1", "number": "2.1", "video": "B01", "status": "ready", "title": "Short-Form Writing: Blogs, Newsletters, and Social Media Posts" },
+          { "id": "l2-2", "number": "2.2", "video": "B02", "status": "ready", "title": "Social Media" },
+          { "id": "l2-3", "number": "2.3", "video": "B03", "status": "ready", "title": "Writing for Magazines" },
+          { "id": "l2-4", "number": "2.4", "video": "B04", "status": "ready", "title": "Writing a Book" }
         ]},
         { "id": "m3", "number": 3, "title": "Science Writing Essentials, Part I", "lectures": [
-          { "id": "l3-1", "number": "3.1", "video": "C01", "status": "todo", "title": "Knowing Your Audience" },
-          { "id": "l3-2", "number": "3.2", "video": "C02", "status": "todo", "title": "Hooking Your Audience" },
-          { "id": "l3-3", "number": "3.3", "video": "C03", "status": "todo", "title": "Telling a Story" },
-          { "id": "l3-4", "number": "3.4", "video": "C04", "status": "todo", "title": "Jargon: To Use or Not to Use" }
+          { "id": "l3-1", "number": "3.1", "video": "C01", "status": "ready", "title": "Knowing Your Audience" },
+          { "id": "l3-2", "number": "3.2", "video": "C02", "status": "ready", "title": "Hooking Your Audience" },
+          { "id": "l3-3", "number": "3.3", "video": "C03", "status": "ready", "title": "Telling a Story" },
+          { "id": "l3-4", "number": "3.4", "video": "C04", "status": "ready", "title": "Jargon: To Use or Not to Use" }
         ]},
         { "id": "m4", "number": 4, "title": "Science Writing Essentials, Part II", "lectures": [
-          { "id": "l4-1", "number": "4.1", "video": "D01", "status": "todo", "title": "Using Metaphors, Anecdotes, and Examples" },
-          { "id": "l4-2", "number": "4.2", "video": "D02", "status": "todo", "title": "AI and Science Writing" },
-          { "id": "l4-3", "number": "4.3", "video": "D03", "status": "todo", "title": "How to Get Started in Science Writing" },
+          { "id": "l4-1", "number": "4.1", "video": "D01", "status": "ready", "title": "Using Metaphors, Anecdotes, and Examples" },
+          { "id": "l4-2", "number": "4.2", "video": "D02", "status": "ready", "title": "AI and Science Writing" },
+          { "id": "l4-3", "number": "4.3", "video": "D03", "status": "ready", "title": "How to Get Started in Science Writing" },
           { "id": "l4-4", "number": "4.4", "video": "D05", "status": "todo", "title": "Interview with Science Writers" }
         ]}
       ]

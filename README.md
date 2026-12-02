@@ -52,6 +52,7 @@ Each lecture's `data.js` lists `activities`. An activity has a `title`, optional
 | `highlight` | Click phrases in a passage to find the right ones |
 | `revise`    | Click a highlighted phrase and choose a replacement |
 | `multi`     | Select all that apply, then check |
+| `order` | Put cards in order with Move up / Move down buttons. `items` are listed in the correct order and shuffled for the learner. |
 | `number`    | Type a number, then check (optional dot-grid `grid`) |
 
 Any step can have `heading`, `instructions`, `context`, `prompt`, `figure`, and a `reveal` shown once it's solved. The lecture files in `c1/` are working examples of every type. An activity written with a top-level `type` (as in 1.2 and 5.2) is treated as a single step.
