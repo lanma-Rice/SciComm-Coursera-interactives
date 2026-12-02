@@ -6,6 +6,7 @@ window.LECTURE = {
       title: "Activity 1: Match the topic to the outlet",
       meta: "Optional · About 2 minutes · Matching",
       instructions: "Each topic below is best aimed at one outlet. Match each topic to the outlet that would reach the right readers. You can try again as many times as you like; your correct matches stay in place.",
+      figure: "<p class=\"sc-covers-label\">Three outlets you could write for</p><ul class=\"sc-covers\"><li><img src=\"img/sky-beyond.png\" alt=\"Sky &amp; Beyond website with the headline New Exoplanet Could Support Life\" width=\"487\" height=\"238\"><span>Astronomy website or general science publication</span></li><li><img src=\"img/city-journal.png\" alt=\"The City Journal newspaper with the headline Invasive Plant Spotted in Local Area\" width=\"495\" height=\"259\"><span>Local newspaper or local publication</span></li><li><img src=\"img/daily-chronicle.png\" alt=\"The Daily Chronicle op-ed page with the headline Why Science Funding Matters Now\" width=\"507\" height=\"277\"><span>Op-ed page or high-profile publication</span></li></ul>",
       steps: [{
         type: "match",
         selectLabel: "Best outlet",

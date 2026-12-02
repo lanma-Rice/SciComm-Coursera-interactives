@@ -619,3 +619,9 @@ body {
 .sc-ai-q { background: var(--teal-tint); margin: 0; }
 .sc-ai > span, .sc-ai-q > span, .sc-ai-a > span { flex: none; font-weight: 700; font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; background: var(--navy, #0e2841); color: var(--white); border-radius: 6px; padding: .1rem .5rem; margin-top: .1rem; }
 .sc-ai ol { margin: 0; padding-left: 1.3rem; }
+
+/* Outlet covers (3.1) */
+.sc-covers-label { font-weight: 600; margin: 0 0 .4rem; }
+.sc-covers { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .8rem; }
+.sc-covers li { display: flex; flex-direction: column; align-items: center; gap: .3rem; text-align: center; background: var(--white); border: 1px solid var(--line, #c9d4dc); border-radius: var(--radius); padding: .6rem; font-weight: 600; font-size: .9rem; }
+.sc-covers img { max-width: 100%; height: auto; display: block; }
