@@ -975,7 +975,7 @@
     }
     root.appendChild(header);
     root.appendChild(main);
-    root.appendChild(el("footer", { class: "sc-footer", text: "Rice University · " + window.CATALOG.specialization }));
+    root.appendChild(el("footer", { class: "sc-footer", text: "Rice University · " + (meta.course.footer || window.CATALOG.specialization) }));
     reportHeight();
   }
 
