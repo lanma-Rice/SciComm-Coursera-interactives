@@ -1,60 +1,91 @@
-/* Course 3 · Module 4 · Lecture 4.1: Science Photography. Fictional examples. */
+/* Course 3 · Module 4 · Lecture 4.1: Science Photography
+   Source: Course III Ungraded Assessments doc. Fictional examples; photos are described, not shown. */
 window.LECTURE = {
   id: "c3/m4/l4-1",
   activities: [
     {
       title: "Activity 1: What is the photo doing?",
       meta: "Optional · About 2 minutes · Matching",
-      instructions: "Science photographs do different jobs. Match each description to the job the photo does.",
+      instructions: "Science photographs do different jobs. Here are four fictional photos from a field-science project. Match each description to what the photo does.",
       steps: [{
         type: "match",
-        options: ["Reveals what’s too small or too far to see", "Shifts perspective", "Shows the human side of science", "Documents an event or change"],
-        placeholder: "Choose a job…",
-        retryFeedback: "Think about what the viewer gains from seeing it.",
+        options: ["Gives a new point of view", "Reveals the invisible", "Changes our sense of time", "Shows the human side of science"],
+        placeholder: "Choose what the photo does…",
+        retryFeedback: "Ask what the viewer gains from seeing it: a new angle, something too small to see, time stretched or squeezed, or the person doing the work.",
         items: [
-          { text: "A close-up of a mosquito’s mouthparts", answer: "Reveals what’s too small or too far to see", feedback: "Photography can show details the eye can’t see." },
-          { text: "The Earth seen rising over the Moon’s horizon", answer: "Shifts perspective", feedback: "A new viewpoint can change how people see familiar things." },
-          { text: "A portrait of a researcher at work in the field", answer: "Shows the human side of science", feedback: "Photos of people show that science is done by people." },
-          { text: "Aerial photos of a forest before and after clearing", answer: "Documents an event or change", feedback: "A photo can document change over time." }
+          { text: "A beetle photographed from ground level, so the grass looks like a forest.", answer: "Gives a new point of view", feedback: "Shooting from the beetle’s level changes how viewers see something familiar." },
+          { text: "A microscope image of pollen grains, each one a different shape.", answer: "Reveals the invisible", feedback: "Photography can show details too small for the eye." },
+          { text: "A time-lapse of a tide pool as the tide comes in and goes out.", answer: "Changes our sense of time", feedback: "Time-lapse compresses hours into seconds, so slow change becomes visible." },
+          { text: "A researcher knee-deep in a marsh, holding a water sampler and smiling.", answer: "Shows the human side of science", feedback: "Photos of people show that science is done by people." }
         ]
       }],
-      completion: "<p>A science photograph can reveal the unseen, shift perspective, show the people behind science, or document change.</p>"
+      completion: "<p>A science photograph can give a new point of view, reveal the invisible, change our sense of time, or show the people behind the science.</p>"
     },
     {
       title: "Activity 2: Share it right",
-      meta: "Optional · About 2 minutes · Scenario",
-      instructions: "A fictional researcher finds a perfect photo online for a public talk. The page says it’s licensed Creative Commons Attribution-ShareAlike with a credit line, and the credit is the photographer’s name.",
-      steps: [{
-        type: "choice",
-        prompt: "What should she do?",
-        shuffle: true,
-        retryFeedback: "Think about what a license permits and what it asks of you.",
-        options: [
-          { text: "Use it as the license allows, and credit the photographer and the license.", correct: true, feedback: "A Creative Commons license lets you reuse the photo when you follow its terms, including credit." },
-          { text: "Use it without credit. It’s online, so it’s free.", feedback: "Being online doesn’t mean it’s free to use. Check the license." },
-          { text: "Crop and edit it heavily, whatever the license says.", feedback: "Some licenses say not to alter the image. Read the terms first." },
-          { text: "Skip the photo. Public use is never allowed.", feedback: "Public-domain and Creative Commons images are made for reuse, within their terms." }
-        ]
-      }],
-      completion: "<p>Public-domain and Creative Commons photos can be reused, but check the license, give credit, and don’t alter an image marked “do not alter.”</p>"
+      meta: "Optional · About 3 minutes · Scenario, 2 steps",
+      instructions: "A fictional graduate student finds a striking photo of a mangrove seedling online. The page says it is licensed Creative Commons Attribution-NoDerivatives. She wants to use it in a public post.",
+      steps: [
+        {
+          type: "choice",
+          heading: "1. What the license allows",
+          prompt: "Which use is allowed?",
+          shuffle: true,
+          retryFeedback: "This license asks for credit and does not allow changes. Which option does both?",
+          options: [
+            { text: "Post the photo unchanged and credit the photographer and the license.", correct: true, feedback: "That follows both terms: credit is given and nothing is altered." },
+            { text: "Post it with no credit. It’s online, so it’s free.", feedback: "Being online doesn’t make it free to use. This license requires credit." },
+            { text: "Recolor it to match her post’s colors, and credit the photographer.", feedback: "The license forbids changes, and recoloring is a change." },
+            { text: "Don’t use it. Photos found online can never be shared.", feedback: "Creative Commons photos are made for sharing, as long as you follow the terms." }
+          ]
+        },
+        {
+          type: "choice",
+          heading: "2. Alt text for the post",
+          prompt: "Which alt text is best?",
+          shuffle: true,
+          retryFeedback: "Alt text should tell someone who can’t see the photo what it shows and why it matters.",
+          options: [
+            { text: "A young mangrove seedling grows out of gray mud at low tide, showing how a new forest starts at the water’s edge.", correct: true, feedback: "It says what is shown and carries the takeaway." },
+            { text: "IMG_4471.jpg", feedback: "A file name tells a screen-reader user nothing." },
+            { text: "Photo of a shoreline", feedback: "Too vague. It doesn’t say what matters in the photo." },
+            { text: "A beautiful picture you have to see!", feedback: "It praises the photo without describing it." }
+          ]
+        }
+      ],
+      completion: "<p>Check the license, give credit, don’t change an image marked “no derivatives,” and write alt text that says what the photo shows and why it matters.</p>"
     },
     {
       title: "Activity 3: Fix the shot",
-      meta: "Optional · About 2 minutes · Select all that apply",
-      instructions: "A fictional ecologist took a photo of a heron for a public talk. The bird is dead center, the shot was taken at harsh midday, and the camera was held at standing height, looking down on the bird.",
-      steps: [{
-        type: "multi",
-        prompt: "Select every change that would improve the photo.",
-        retryFeedback: "Review the notes, adjust your selections and check again.",
-        correctFeedback: "Composition, light, and angle all change the story.",
-        options: [
-          { text: "Place the heron on one of the rule-of-thirds intersections.", correct: true, feedback: "The focal point sits on the lines’ intersections." },
-          { text: "Shoot in softer light, such as golden hour.", correct: true, feedback: "Lighting changes the story. Soft light is kinder than harsh midday." },
-          { text: "Get lower, to the bird’s eye level.", correct: true, feedback: "Angle and perspective change how the viewer feels about the subject." },
-          { text: "Put a large caption in the middle of the photo.", feedback: "That covers the subject. Put captions beside or below the image." }
-        ]
-      }],
-      completion: "<p>Check composition, light, and angle before you shoot. Small changes make a photo clearer and more compelling.</p>"
+      meta: "Optional · About 1 minute · Scenario, 2 steps",
+      instructions: "A fictional ecologist took a phone photo of a lichen on a rock at noon. The sun was behind the rock and she placed the lichen in the exact center of the frame.",
+      steps: [
+        {
+          type: "choice",
+          heading: "1. Improve the light",
+          prompt: "Which change improves the light?",
+          shuffle: true,
+          retryFeedback: "Think about when and where the light falls.",
+          options: [
+            { text: "Shoot at golden hour, or move so the light falls on the lichen from the side.", correct: true, feedback: "Soft, angled light shows texture. Lighting changes the story." },
+            { text: "Wait for the middle of the day, when the sun is highest.", feedback: "Midday light is harsh and flat." },
+            { text: "Keep the sun behind the rock, but zoom in.", feedback: "Zooming doesn’t fix the light. A backlit subject stays dark." }
+          ]
+        },
+        {
+          type: "choice",
+          heading: "2. Improve the composition",
+          prompt: "Which change improves the composition?",
+          shuffle: true,
+          retryFeedback: "Think about where the eye likes to land in a photo.",
+          options: [
+            { text: "Place the lichen near a rule-of-thirds intersection.", correct: true, feedback: "Putting the subject where the lines of thirds cross is more engaging than the dead center." },
+            { text: "Keep it dead center. It’s the subject, so it belongs in the middle.", feedback: "A centered subject can feel static. The rule of thirds adds interest." },
+            { text: "Put a large caption across the middle of the photo.", feedback: "That covers the subject. Put captions beside or below the photo." }
+          ]
+        }
+      ],
+      completion: "<p>Check the light and the composition before you shoot: soft, angled light, and the subject off-center on a rule-of-thirds intersection.</p>"
     }
   ]
 };

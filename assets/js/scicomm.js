@@ -875,7 +875,7 @@
     multi: function (s) {
       return [el("ul", { class: "sc-text-list" }, s.options.map(function (o) { return el("li", { text: o.text }); })),
         answer(s.options.map(function (o) {
-          return el("p", null, [el("strong", { text: (o.correct ? "Select: " : "Don’t select: ") }), o.text + ". " + (o.feedback || "")]);
+          return el("p", null, [el("strong", { text: (o.correct ? "Select: " : "Don’t select: ") }), (o.text || stripTags(o.html)).replace(/\.+$/, "") + ". " + (o.feedback || "")]);
         }))];
     },
     order: function (s) {

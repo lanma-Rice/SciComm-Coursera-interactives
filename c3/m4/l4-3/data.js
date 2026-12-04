@@ -1,46 +1,55 @@
-/* Course 3 · Module 4 · Lecture 4.3: Long Science Videos. Fictional examples. */
+/* Course 3 · Module 4 · Lecture 4.3: Long Science Videos
+   Source: Course III Ungraded Assessments doc. Fictional examples. */
 window.LECTURE = {
   id: "c3/m4/l4-3",
   activities: [
     {
-      title: "Activity 1: Audio or visual column?",
+      title: "Activity 1: Audio or visuals?",
       meta: "Optional · About 2 minutes · Sorting",
-      instructions: "A dual-column script has an audio column and a visual column. Here are pieces of a fictional script about coral reefs. Sort each into the column where it belongs.",
+      instructions: "A dual-column script keeps what viewers hear next to what they see. Here are pieces of a fictional script about a water-testing lab. Sort each into the column where it belongs.",
       steps: [{
         type: "sort",
         poolLabel: "Script pieces",
-        categories: [{ id: "audio", label: "Audio column" }, { id: "visual", label: "Visual column" }],
-        retryFeedback: "If you could hear it, it goes in audio. If you would see it, it goes in visual.",
+        categories: [{ id: "audio", label: "Audio" }, { id: "visual", label: "Visuals" }],
+        retryFeedback: "If viewers hear it, it goes in Audio. If they see it, it goes in Visuals.",
         cards: [
-          { category: "audio", text: "Narrator (voice-over): “Coral reefs are home to an extraordinary variety of life.”", feedback: "Voice-over is audio." },
-          { category: "audio", text: "Gentle, hopeful music for the next section", feedback: "Music is audio." },
-          { category: "audio", text: "Sound of waves", feedback: "Sound effects are audio." },
-          { category: "visual", text: "Slow aerial shot of a reef", feedback: "Footage is visual." },
-          { category: "visual", text: "Close-up of a clownfish among anemone tentacles", feedback: "B-roll is visual." },
-          { category: "visual", text: "On-screen label: “Great Barrier Reef”", feedback: "On-screen text is visual." }
-        ]
+          { category: "audio", text: "Narration: “Every drop tells a story.”", feedback: "Narration is audio." },
+          { category: "audio", text: "Soft, curious music", feedback: "Music is audio." },
+          { category: "audio", text: "The sound of water being poured", feedback: "A sound effect is audio." },
+          { category: "visual", text: "A graph of nitrate levels on screen", feedback: "Anything on screen is visual." },
+          { category: "visual", text: "B-roll of the lab bench and its glassware", feedback: "B-roll is footage, so it’s visual." },
+          { category: "visual", text: "A close-up camera angle on a sample tube", feedback: "A camera angle is part of what viewers see." }
+        ],
+        reveal: "<h3 class='sc-step-heading'>A two-column script</h3><table class='sc-c3table'><caption>Excerpt from a fictional dual-column script</caption><thead><tr><th scope='col'>Visuals</th><th scope='col'>Audio</th></tr></thead><tbody>" +
+          "<tr><td>Close-up of a sample tube</td><td>Sound of water being poured. Narration: “Every drop tells a story.”</td></tr>" +
+          "<tr><td>B-roll of the lab bench and glassware</td><td>Soft, curious music</td></tr>" +
+          "<tr><td>Graph of nitrate levels on screen</td><td>Narration: “This one has doubled in a year.”</td></tr></tbody></table>"
       }],
-      completion: "<p>A dual-column script keeps what viewers hear and what they see side by side, so the two work together.</p>"
+      completion: "<p>A dual-column script lists the visuals and the audio side by side, so the two work together.</p>"
     },
     {
-      title: "Activity 2: Short or long?",
+      title: "Activity 2: Short, long, or both?",
       meta: "Optional · About 2 minutes · Sorting",
-      instructions: "Short and long-form videos have different needs. Sort each statement.",
+      instructions: "Short and long-form science videos share some needs and differ in others. Sort each statement.",
       steps: [{
         type: "sort",
         poolLabel: "Statements",
-        categories: [{ id: "short", label: "Short video" }, { id: "long", label: "Long-form video" }],
-        retryFeedback: "Think about the screen, the length, and how much structure the story needs.",
+        categories: [
+          { id: "short", label: "Short-form" },
+          { id: "long", label: "Long-form" },
+          { id: "both", label: "Both" }
+        ],
+        retryFeedback: "Think about the screen, the length, and which needs apply to every science video.",
         cards: [
-          { category: "short", text: "9:16 vertical", feedback: "Short videos are typically vertical." },
-          { category: "short", text: "Mostly watched on phones", feedback: "Short videos are mostly watched on phones." },
-          { category: "short", text: "Needs a hook in the first moments", feedback: "Viewers decide fast whether to keep watching." },
-          { category: "long", text: "16:9 horizontal", feedback: "Long-form video is typically horizontal." },
-          { category: "long", text: "Often watched on larger screens", feedback: "Long-form video is often watched on larger screens." },
-          { category: "long", text: "Needs stronger narrative structure and a storyboard", feedback: "The longer the video, the stronger the story needs to be." }
+          { category: "short", text: "Mostly watched on phones.", feedback: "Short videos are mostly watched on phones." },
+          { category: "short", text: "Jump cuts are standard.", feedback: "Quick cuts keep a short video moving." },
+          { category: "long", text: "A storyboard helps plan the chapters.", feedback: "A longer video needs more structure, so plan it with a storyboard." },
+          { category: "long", text: "A proofread transcript makes it accessible.", feedback: "Long-form videos need a proofread transcript for accessibility." },
+          { category: "both", text: "Good lighting and clear audio.", feedback: "Viewers leave when they can’t see or hear well, whatever the length." },
+          { category: "both", text: "A clear goal and audience.", feedback: "Every science video starts with a goal and an audience." }
         ]
       }],
-      completion: "<p>Short videos are vertical, phone-first, and hook-driven. Long-form videos are horizontal and need a stronger story, so plan with a storyboard.</p>"
+      completion: "<p>Short videos are phone-first with quick cuts. Long-form videos need a storyboard and a proofread transcript. Both need clear goals, good light, and good audio.</p>"
     }
   ]
 };

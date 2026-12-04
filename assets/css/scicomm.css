@@ -751,3 +751,27 @@ body {
 .sc-img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
 .sc-c3card .sc-img { margin: .4rem 0; }
 .sc-fig .sc-img { margin: .25rem 0; }
+
+/* Chart-choice options and mock graphs */
+.sc-chartopt { display: flex; align-items: center; gap: .9rem; }
+.sc-chartopt svg { flex: 0 0 auto; width: 112px; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.sc-chartfig svg { display: block; width: 100%; max-width: 560px; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.sc-chartfig details { margin-top: .5rem; }
+.sc-chartfig table { border-collapse: collapse; margin: .4rem 0; font-size: .95rem; }
+.sc-chartfig th, .sc-chartfig td { border: 1px solid var(--line); padding: .25rem .6rem; text-align: left; }
+.sc-chartfig figcaption { margin-top: .4rem; font-size: .95rem; }
+
+/* Grayscale wireframe mock (3.2) */
+.sc-wire { margin: .5rem 0 1rem; padding: .75rem; background: #f4f4f4; border: 1px solid var(--line); border-radius: 8px; max-width: 640px; }
+.sc-wire-title { background: #bdbdbd; padding: .5rem .75rem; font-weight: 700; border-radius: 4px; }
+.sc-wire-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .5rem 0; }
+.sc-wire-panel { background: #fff; border: 1px dashed #888; border-radius: 4px; padding: .5rem; font-size: .8rem; }
+.sc-wire-lines { display: block; height: 3.6rem; margin-top: .3rem; background: repeating-linear-gradient(#cfcfcf 0 .35rem, transparent .35rem .6rem); }
+.sc-wire-chips { display: flex; flex-wrap: wrap; gap: .3rem; align-items: center; font-size: .8rem; margin: .4rem 0; }
+.sc-wire-chip { width: 1.4rem; height: 1.4rem; border: 1px solid #666; border-radius: 3px; }
+.sc-wire-stat { text-align: right; font-size: .65rem; color: #555; margin-top: .25rem; }
+.sc-wire-big { background: #7d7d7d; color: #fff; text-align: center; font-weight: 700; font-size: 1.3rem; padding: .4rem; border-radius: 4px; }
+.sc-wire-arrow { text-align: center; align-self: center; font-weight: 700; }
+@media (max-width: 480px) { .sc-wire-row { grid-template-columns: 1fr; } }
+.sc-wire-row--arrows { grid-template-columns: 1fr auto 1fr auto 1fr; }
+@media (max-width: 480px) { .sc-wire-row--arrows { grid-template-columns: 1fr; } .sc-wire-arrow { transform: rotate(90deg); } }

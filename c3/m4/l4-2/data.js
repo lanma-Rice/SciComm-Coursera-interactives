@@ -1,46 +1,49 @@
-/* Course 3 · Module 4 · Lecture 4.2: Short Science Videos. Fictional examples. */
+/* Course 3 · Module 4 · Lecture 4.2: Short Science Videos
+   Source: Course III Ungraded Assessments doc. Fictional examples. */
 window.LECTURE = {
   id: "c3/m4/l4-2",
   activities: [
     {
-      title: "Activity 1: Set up the short video",
-      meta: "Optional · About 1 minute · Select all that apply",
-      instructions: "A fictional graduate student is planning a 45-second video about tide pools to post on social media.",
+      title: "Activity 1: Set up the shot",
+      meta: "Optional · About 2 minutes · Select all that apply",
+      instructions: "A fictional researcher is planning a vertical clip about bees, to be watched on a phone.",
       steps: [{
         type: "multi",
-        prompt: "Select every choice that follows short-video principles.",
+        prompt: "Select every choice that helps.",
         retryFeedback: "Review the notes, adjust your selections and check again.",
-        correctFeedback: "Know the goal and audience, hook fast, tell a story, and keep it plain, genuine, and fun.",
+        correctFeedback: "Shoot vertical, light the face, set the camera a bit away and above eye level, and add captions.",
         options: [
-          { text: "Decide one goal and the audience before filming.", correct: true, feedback: "The goal and audience shape every other choice." },
-          { text: "Start with a hook in the first seconds.", correct: true, feedback: "People decide quickly whether to keep watching." },
-          { text: "Use plain language and a story.", correct: true, feedback: "Short videos use the same principles as other science communication." },
-          { text: "Be yourself and have fun, with humor if it suits you.", correct: true, feedback: "Authenticity and humor help people connect." },
-          { text: "Start with a long introduction of herself and her lab.", feedback: "A long introduction loses viewers before the point." }
+          { text: "Hold the phone upright, in 9:16.", correct: true, feedback: "Short videos are watched on phones, so shoot vertical." },
+          { text: "Put the light in front of her face.", correct: true, feedback: "Light the subject from the front so the face is clear." },
+          { text: "Place the camera a bit above eye level and a little farther away, about an arm’s length or more.", correct: true, feedback: "A slightly high, slightly distant camera is flattering and gives room to frame." },
+          { text: "Add captions.", correct: true, feedback: "Many people watch with the sound off, and captions make the video accessible." },
+          { text: "Sit with a bright window behind her.", feedback: "A bright window behind the subject leaves the face dark." },
+          { text: "Rely on the phone’s built-in microphone in a loud hall.", feedback: "In a noisy place, use a separate microphone close to the speaker." }
         ]
       }],
-      completion: "<p>Short videos use the same principles as other science communication: a clear goal, a hook, a story, plain language, and authenticity.</p>"
+      completion: "<p>A good short video starts with a good setup: vertical, front light, a flattering camera position, clear sound, and captions.</p>"
     },
     {
       title: "Activity 2: Cut for speed",
       meta: "Optional · About 2 minutes · Click and cut",
-      instructions: "Editing tightly keeps momentum. Here is a fictional raw transcript. Select the parts you would cut. Keep what carries the message.",
+      instructions: "Editing tightly keeps momentum. Here is a fictional 20-second raw transcript. Select the parts you would cut, and keep the hook and the closing message.",
       steps: [{
         type: "highlight",
-        hint: "Look for filler words and dead air, but keep words that carry the message.",
+        hint: "Look for filler words, dead air, and a tangent, but keep the words that carry the message.",
         segments: [
           { text: "[pause]", correct: true, after: " ", feedback: "Cut the dead air at the start so the video opens right away." },
           { text: "Um,", correct: true, after: " ", feedback: "Filler word. Cut it." },
-          { text: "tide pools are tiny worlds.", lead: "Keep this one.", after: " ", feedback: "This is the hook. It stays." },
+          { text: "a honeybee visits about 2,000 flowers in a day.", lead: "Keep this one.", after: " ", feedback: "This is the hook. It stays." },
           { text: "Uh,", correct: true, after: " ", feedback: "Filler word. Cut it." },
-          { text: "every pool holds animals that survive being underwater and then out of water, twice a day.", lead: "Keep this one.", after: " ", feedback: "This is the message. It stays." },
-          { text: "[pause]", correct: true, after: " ", feedback: "Remove the silence to keep momentum." },
-          { text: "Um,", correct: true, after: " ", feedback: "Filler word. Cut it." },
-          { text: "that’s what makes them so tough.", lead: "Keep this one.", feedback: "This is the payoff. It stays." }
+          { text: "she carries pollen on her legs, and that pollen feeds the whole hive.", lead: "Keep this one.", after: " ", feedback: "This is the message. It stays." },
+          { text: "[long pause]", correct: true, after: " ", feedback: "Remove the silence to keep momentum." },
+          { text: "Oh, that reminds me, my neighbor keeps a hive, and last summer his cat got stuck in the fence, which was a whole thing.", correct: true, after: " ", feedback: "A tangent. It pulls viewers away from the message. Cut it." },
+          { text: "Anyway,", correct: true, after: " ", feedback: "A filler transition. With the tangent gone, you don’t need it." },
+          { text: "next time you see a bee, remember she’s working hard.", lead: "Keep this one.", feedback: "This is the closing message. It stays." }
         ],
-        reveal: "<h3 class='sc-step-heading'>Tight and engaging</h3><blockquote>“Tide pools are tiny worlds. Every pool holds animals that survive being underwater and then out of water, twice a day. That’s what makes them so tough.”</blockquote><p>Removing pauses and filler keeps momentum, holds attention, and delivers the message.</p>"
+        reveal: "<h3 class='sc-step-heading'>Tight and engaging</h3><blockquote>“A honeybee visits about 2,000 flowers in a day. She carries pollen on her legs, and that pollen feeds the whole hive. Next time you see a bee, remember she’s working hard.”</blockquote><p>Removing pauses, filler and the tangent keeps the momentum, and the hook and the closing message are untouched.</p>"
       }],
-      completion: "<p>Edit tightly. Remove the pauses and filler words and keep what delivers the message.</p>"
+      completion: "<p>Edit tightly. Cut the pauses, filler words and tangents, and keep what delivers the message.</p>"
     }
   ]
 };

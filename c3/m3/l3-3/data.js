@@ -1,43 +1,48 @@
-/* Course 3 · Module 3 · Lecture 3.3: Scientific Illustration. Fictional examples. */
+/* Course 3 · Module 3 · Lecture 3.3: Scientific Illustration
+   Source: Course III Ungraded Assessments doc. Fictional examples. */
 window.LECTURE = {
   id: "c3/m3/l3-3",
   activities: [
     {
-      title: "Activity 1: Photograph or illustration?",
-      meta: "Optional · About 2 minutes · Sorting",
-      instructions: "Photographs show what is there. Illustrations can show what can’t be photographed, and they can be realistic, symbolic, or stylized. Sort each need by the better choice.",
+      title: "Activity 1: Photo or illustration?",
+      meta: "Optional · About 2 minutes · Select all that apply",
+      instructions: "Photographs show what is there. Illustrations can show what a camera can’t, from any angle. A fictional museum is planning images for an exhibit.",
       steps: [{
-        type: "sort",
-        poolLabel: "Needs",
-        categories: [{ id: "photo", label: "Photograph" }, { id: "illus", label: "Illustration" }],
-        retryFeedback: "Ask whether the thing can be photographed, and whether you need to show only the parts that matter.",
-        cards: [
-          { category: "photo", text: "Showing what a field site really looked like on the day of the survey", feedback: "A photo documents a real place at a real time." },
-          { category: "photo", text: "Showing a real specimen exactly as you found it", feedback: "A photo shows the real specimen, with all its details." },
-          { category: "illus", text: "Labeling the parts of a plant cell", feedback: "An illustration can simplify and label the parts that matter, without the clutter of a micrograph." },
-          { category: "illus", text: "Showing how something works inside a living body", feedback: "You can’t photograph it, but you can illustrate it." },
-          { category: "illus", text: "Picturing an extinct animal", feedback: "Illustration can show what no camera ever could." },
-          { category: "illus", text: "Giving a technical topic a friendly, consistent look across a handout", feedback: "Illustration is flexible: realistic, symbolic, or stylized as needed." }
+        type: "multi",
+        prompt: "Select every need that calls for an illustration.",
+        retryFeedback: "Ask whether a camera could capture it, and whether you need to show only the parts that matter.",
+        correctFeedback: "Illustration shows what no camera can: the extinct, the unseen, the not-yet-existing, and the one part that matters.",
+        options: [
+          { text: "A scene of an animal that went extinct long ago.", correct: true, feedback: "No camera ever saw it. An illustration can show it." },
+          { text: "One structure highlighted inside a crowded specimen.", correct: true, feedback: "An illustration can emphasize the part that matters and leave out the clutter." },
+          { text: "A process that happens at the scale of molecules.", correct: true, feedback: "It is too small to photograph, but you can illustrate it." },
+          { text: "A hypothetical future species the exhibit imagines.", correct: true, feedback: "It doesn’t exist yet, so only an illustration can show it." },
+          { text: "A crowd at the exhibit’s opening day.", feedback: "A photograph documents a real event." },
+          { text: "A real instrument as it looks in the lab today.", feedback: "A photograph shows the real thing exactly as it is." }
         ]
       }],
-      completion: "<p>Use a photograph to document what’s real. Use an illustration to explain, simplify, or show what can’t be photographed.</p>"
+      completion: "<p>Use a photograph to document what is real. Use an illustration when you need to show what can’t be photographed, from realistic to symbolic.</p>"
     },
     {
-      title: "Activity 2: Choose the tool",
+      title: "Activity 2: Choose your tool",
       meta: "Optional · About 2 minutes · Matching",
-      instructions: "There are scientific illustration tools and general image tools. Match each job to the tool that fits best.",
+      instructions: "Illustration tools range from pencil and tablet to science-specific programs and AI. Match each fictional job to the approach that fits.",
       steps: [{
         type: "match",
-        options: ["ChemDraw", "BioRender", "Canva"],
-        placeholder: "Choose a tool…",
-        retryFeedback: "Think about what each tool is made for: chemical structures, life-science figures, or general design.",
+        options: [
+          "A tablet or sketching app with easy undo",
+          "A scientific illustration program with a library of ready-made parts",
+          "AI image generation, with careful prompting, an accuracy check, and disclosure"
+        ],
+        placeholder: "Choose an approach…",
+        retryFeedback: "Think about the job: a quick sketch you will redo, a figure built from standard parts, or a first-draft image.",
         items: [
-          { text: "Drawing the structure of a molecule for a chemistry handout", answer: "ChemDraw", feedback: "ChemDraw is built for chemical structures." },
-          { text: "Putting together a signaling-pathway figure from ready-made life-science icons", answer: "BioRender", feedback: "BioRender is a scientific illustration tool with libraries of biology icons." },
-          { text: "Making a flyer for an open-house event with photos and text", answer: "Canva", feedback: "Canva is a general design tool with templates for flyers and posts." }
+          { text: "A concept sketch for a poster. You expect to redo it many times.", answer: "A tablet or sketching app with easy undo", feedback: "Easy undo and quick redraws suit a sketch you will keep changing." },
+          { text: "A cell diagram that needs ready-made parts, such as a nucleus and mitochondria.", answer: "A scientific illustration program with a library of ready-made parts", feedback: "Programs such as BioRender or SciDraw come with science icons and parts." },
+          { text: "A first-draft background image for a slide.", answer: "AI image generation, with careful prompting, an accuracy check, and disclosure", feedback: "AI can draft a background, but it needs a careful prompt, an accuracy check, and a note that AI was used." }
         ]
       }],
-      completion: "<p>Scientific illustration tools (such as SciDraw, BioRender, and ChemDraw) are built for science. General tools (such as Canva, Illustrator, and Photoshop) are flexible for everything else. Pick the one that fits the job.</p>"
+      completion: "<p>Match the tool to the job. Sketch tools are quick, science programs give you ready-made parts, and AI needs careful prompts, an accuracy check, and disclosure.</p>"
     }
   ]
 };

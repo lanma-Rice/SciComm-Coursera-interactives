@@ -1,24 +1,24 @@
-/* Course 3 · Module 3 · Lecture 3.4: Science Cartoons and Animation. Fictional examples. */
+/* Course 3 · Module 3 · Lecture 3.4: Science Cartoons and Animation
+   Source: Course III Ungraded Assessments doc. Fictional examples. */
 window.LECTURE = {
   id: "c3/m3/l3-4",
   activities: [
     {
       title: "Activity 1: Match the format",
       meta: "Optional · About 2 minutes · Matching",
-      instructions: "Match each goal to the format that suits it best.",
+      instructions: "Match each description to the format it describes.",
       steps: [{
         type: "match",
-        options: ["Comic (still sequence)", "Animation (movement and audio)", "Cartoon character", "Scientific illustration"],
+        options: ["Comic", "Animation", "Storyboard"],
         placeholder: "Choose a format…",
-        retryFeedback: "Think about what each format does best: still panels, motion and sound, friendly characters, or precise detail.",
+        retryFeedback: "Think about stills versus movement and sound, and which one is a plan for the other.",
         items: [
-          { text: "Tell a short story in a few still panels that people can read at their own pace", answer: "Comic (still sequence)", feedback: "A comic is a still sequence." },
-          { text: "Show a process unfolding step by step, with a narrator", answer: "Animation (movement and audio)", feedback: "Animation adds movement and audio." },
-          { text: "Make a gross or scary topic, like parasites, less intimidating", answer: "Cartoon character", feedback: "Cartoons lower the barrier and invite viewers in." },
-          { text: "Show exact anatomical detail for a textbook", answer: "Scientific illustration", feedback: "When precise detail matters, use a detailed scientific illustration." }
+          { text: "Cartoons in a sequence that tells a story, read at the reader’s own pace.", answer: "Comic", feedback: "A comic is a still sequence." },
+          { text: "A moving cartoon that can include audio.", answer: "Animation", feedback: "Animation adds movement and audio to a cartoon." },
+          { text: "Drawings plus the audio text, used to plan an animation before making it.", answer: "Storyboard", feedback: "A storyboard plans the animation, frame by frame, with the audio text." }
         ]
       }],
-      completion: "<p>Comics are still sequences. Animation adds movement and audio. Cartoons are approachable. Scientific illustration keeps the detail.</p>"
+      completion: "<p>A comic is a still sequence, an animation is a moving cartoon with audio, and a storyboard plans the animation.</p>"
     },
     {
       title: "Activity 2: Strength or watch-out?",
@@ -27,35 +27,35 @@ window.LECTURE = {
       steps: [{
         type: "sort",
         poolLabel: "Points",
-        categories: [{ id: "strength", label: "Strength" }, { id: "watch", label: "Watch out" }],
-        retryFeedback: "Does this point describe what cartoons do well, or a risk to manage?",
+        categories: [{ id: "why", label: "Why use a cartoon" }, { id: "watch", label: "Watch out for" }],
+        retryFeedback: "Does this point describe what a cartoon does well, or a risk to manage?",
         cards: [
-          { category: "strength", text: "Makes intimidating topics feel less scary", feedback: "Cartoons lower the barrier." },
-          { category: "strength", text: "Humor lightens the mood", feedback: "A light touch can ease tension around a heavy topic." },
-          { category: "strength", text: "Characters build connection and empathy", feedback: "Relatable characters help people connect." },
-          { category: "watch", text: "Oversimplifying can remove important information", feedback: "Check what got lost between the detailed version and the cartoon." },
-          { category: "watch", text: "A playful tone can feel wrong for a serious subject", feedback: "Match the tone to the topic." },
-          { category: "watch", text: "A character that is too cute can distract from the science", feedback: "The cartoon should serve the message, not compete with it." }
+          { category: "why", text: "It lowers the barrier to engage with a topic.", feedback: "Cartoons make intimidating or gross topics approachable." },
+          { category: "why", text: "Personifying a cell builds empathy.", feedback: "Giving a cell a personality helps viewers connect." },
+          { category: "why", text: "A narrative creates a hook.", feedback: "A story gives viewers a reason to keep watching." },
+          { category: "watch", text: "Oversimplifying can remove important information.", feedback: "Check what was lost between the detailed version and the cartoon." },
+          { category: "watch", text: "Readers may assume cells think like people.", feedback: "Personification can leave the wrong impression about how living things work." },
+          { category: "watch", text: "A playful tone can trivialize a serious topic.", feedback: "Match the tone to the subject." }
         ]
       }],
-      completion: "<p>Cartoons lower barriers and build connection. Check that nothing important got lost and that the tone fits.</p>"
+      completion: "<p>Cartoons lower barriers, build empathy, and create hooks. Watch for lost information, mistaken assumptions, and a tone that doesn’t fit.</p>"
     },
     {
-      title: "Activity 3: Cartoon, right here?",
+      title: "Activity 3: Is a cartoon right here?",
       meta: "Optional · About 1 minute · Scenario",
-      instructions: "A fictional health team is making materials about a newly diagnosed chronic illness. One designer proposes a goofy cartoon mascot who cracks jokes throughout.",
+      instructions: "A fictional health agency wants to explain a serious infectious disease to the public.",
       steps: [{
         type: "choice",
-        prompt: "What’s the best response?",
+        prompt: "Which approach fits best?",
         shuffle: true,
-        retryFeedback: "Think about who is reading and how they might feel.",
+        retryFeedback: "Think about the topic, the audience, and the benefit of a clear visual.",
         options: [
-          { text: "Keep a gentle, warm cartoon style, with a calm tone and no jokes about the illness.", correct: true, feedback: "A friendly style can still make the topic approachable. Match the tone to the subject and the audience’s situation." },
-          { text: "Go with the goofy mascot. Humor always helps.", feedback: "Humor lightens some topics but it can feel dismissive when readers are worried." },
-          { text: "Drop the visuals entirely. Cartoons are never appropriate for health.", feedback: "Cartoons can make health information easier to approach. Tone is the issue, not the format." }
+          { text: "An accurate, respectful animated explainer.", correct: true, feedback: "Animation can make a serious topic clear and approachable while keeping a respectful tone." },
+          { text: "A joking germ mascot who laughs through the symptoms.", feedback: "Jokes trivialize a serious illness. Match the tone to the topic." },
+          { text: "No visuals, only text, because the topic is too serious.", feedback: "That gives up a clear benefit. Visuals can help, as long as the tone is right." }
         ]
       }],
-      completion: "<p>Cartoons are a tool, not a default. Match the tone to the topic and to how your audience feels.</p>"
+      completion: "<p>A cartoon is a tool, not a default. Choose it when it helps, and match the tone to the topic.</p>"
     }
   ]
 };
