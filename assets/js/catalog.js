@@ -98,24 +98,24 @@ window.CATALOG =
           { "id": "l1-5", "number": "1.5", "video": "A05", "status": "ready", "title": "Speaking with Children" }
         ]},
         { "id": "m2", "number": 2, "title": "Presentation Essentials", "lectures": [
-          { "id": "l2-1", "number": "2.1", "video": "B01", "status": "todo", "title": "Crafting Your Message" },
-          { "id": "l2-2", "number": "2.2", "video": "B02", "status": "todo", "title": "Sticking to Your Talking Points" },
-          { "id": "l2-3", "number": "2.3", "video": "B03", "status": "todo", "title": "Practicing Your Presentation" },
-          { "id": "l2-4", "number": "2.4", "video": "B04", "status": "todo", "title": "Honing Your Delivery" },
-          { "id": "l2-5", "number": "2.5", "video": "B05", "status": "todo", "title": "Engaging Your Audience" },
-          { "id": "l2-6", "number": "2.6", "video": "B06", "status": "todo", "title": "Visual Aids" }
+          { "id": "l2-1", "number": "2.1", "video": "B01", "status": "ready", "title": "Crafting Your Message" },
+          { "id": "l2-2", "number": "2.2", "video": "B02", "status": "ready", "title": "Sticking to Your Talking Points" },
+          { "id": "l2-3", "number": "2.3", "video": "B03", "status": "ready", "title": "Practicing Your Presentation" },
+          { "id": "l2-4", "number": "2.4", "video": "B04", "status": "ready", "title": "Honing Your Delivery" },
+          { "id": "l2-5", "number": "2.5", "video": "B05", "status": "ready", "title": "Engaging Your Audience" },
+          { "id": "l2-6", "number": "2.6", "video": "B06", "status": "ready", "title": "Visual Aids" }
         ]},
         { "id": "m3", "number": 3, "title": "Visual Storytelling Basics", "lectures": [
-          { "id": "l3-1", "number": "3.1", "video": "C01", "status": "todo", "title": "Graphs and Figures" },
-          { "id": "l3-2", "number": "3.2", "video": "C02", "status": "todo", "title": "Infographics" },
-          { "id": "l3-3", "number": "3.3", "video": "C03", "status": "todo", "title": "Scientific Illustration" },
-          { "id": "l3-4", "number": "3.4", "video": "C04", "status": "todo", "title": "Science Cartoons and Animation" }
+          { "id": "l3-1", "number": "3.1", "video": "C01", "status": "ready", "title": "Graphs and Figures" },
+          { "id": "l3-2", "number": "3.2", "video": "C02", "status": "ready", "title": "Infographics" },
+          { "id": "l3-3", "number": "3.3", "video": "C03", "status": "ready", "title": "Scientific Illustration" },
+          { "id": "l3-4", "number": "3.4", "video": "C04", "status": "ready", "title": "Science Cartoons and Animation" }
         ]},
         { "id": "m4", "number": 4, "title": "Visual Media and Production", "lectures": [
-          { "id": "l4-1", "number": "4.1", "video": "D01", "status": "todo", "title": "Science Photography" },
-          { "id": "l4-2", "number": "4.2", "video": "D02", "status": "todo", "title": "Short Science Videos" },
-          { "id": "l4-3", "number": "4.3", "video": "D03", "status": "todo", "title": "Long Science Videos" },
-          { "id": "l4-4", "number": "4.4", "video": "D04", "status": "todo", "title": "Visual Science Communication Using AI" }
+          { "id": "l4-1", "number": "4.1", "video": "D01", "status": "ready", "title": "Science Photography" },
+          { "id": "l4-2", "number": "4.2", "video": "D02", "status": "ready", "title": "Short Science Videos" },
+          { "id": "l4-3", "number": "4.3", "video": "D03", "status": "ready", "title": "Long Science Videos" },
+          { "id": "l4-4", "number": "4.4", "video": "D04", "status": "ready", "title": "Visual Science Communication Using AI" }
         ]}
       ]
     }
