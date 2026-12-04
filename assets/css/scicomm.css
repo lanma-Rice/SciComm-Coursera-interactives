@@ -742,7 +742,7 @@ body {
 .sc-c3card ul li { margin: .15rem 0; }
 .sc-c3cards--two { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 
-/* Picture options (inline SVG illustrations) */
-.sc-setup { display: inline-flex; flex-direction: column; gap: .4rem; align-items: flex-start; }
-.sc-setup svg { width: min(100%, 340px); height: auto; border-radius: 8px; border: 1px solid var(--line); }
-.sc-setup-cap { font-weight: 700; }
+/* Picture options (photos) */
+.sc-setup-img { display: block; width: min(100%, 360px); height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.sc-fig { margin: .5rem 0 1rem; }
+.sc-fig figcaption { margin-top: .4rem; font-size: .95rem; }
