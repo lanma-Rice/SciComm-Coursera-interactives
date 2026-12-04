@@ -66,6 +66,7 @@ window.LECTURE = {
           prompt: "Which change improves the light?",
           shuffle: true,
           retryFeedback: "Think about when and where the light falls.",
+          reveal: "<p>The same scene can look flat, glowing, or dark depending on the light.</p><figure class='sc-fig'><img class='sc-img' src='img/lighting.webp' alt='Three versions of the same photo of a monarch butterfly on a purple flower in a mountain meadow. Midday: bright, flat light with a blue sky. Golden hour: warm low sun lighting the flower from the side, with glowing texture. Low light: dark and muted, with little detail. The images were created with AI.' width='1600' height='748'><figcaption>Same scene, three kinds of light. Golden hour, with the sun low and to the side, shows the most texture.</figcaption></figure>",
           options: [
             { text: "Shoot at golden hour, or move so the light falls on the lichen from the side.", correct: true, feedback: "Soft, angled light shows texture. Lighting changes the story." },
             { text: "Wait for the middle of the day, when the sun is highest.", feedback: "The midday sun is high overhead. Golden hour, when the sun is low and lights the subject from the side, is better." },
@@ -78,6 +79,7 @@ window.LECTURE = {
           prompt: "Which change improves the composition?",
           shuffle: true,
           retryFeedback: "Think about where the eye likes to land in a photo.",
+          reveal: "<p>The rule of thirds splits the frame into a 3-by-3 grid. Put the subject near a crossing.</p><figure class='sc-fig'><img class='sc-img' src='img/rule-of-thirds.webp' alt='Two photos with a rule-of-thirds grid. On the left, an ant on a rock with its head at the upper-left intersection. On the right, the Earth rising over the Moon’s horizon, with the Earth at the upper-right intersection.' width='1600' height='510'><figcaption>In both photos the subject sits near an intersection of the thirds, not in the center.</figcaption></figure>",
           options: [
             { text: "Place the lichen near a rule-of-thirds intersection.", correct: true, feedback: "Putting the subject where the lines of thirds cross is more engaging than the dead center." },
             { text: "Keep it dead center. It’s the subject, so it belongs in the middle.", feedback: "A centered subject can feel static. The rule of thirds adds interest." },

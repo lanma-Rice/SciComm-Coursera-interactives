@@ -17,6 +17,7 @@ window.LECTURE = {
         ],
         placeholder: "Choose the next step…",
         retryFeedback: "Think about what each situation calls for: a better request, honesty, a fact-check, or a fix for a skewed result.",
+        reveal: "<p>Two of these in pictures:</p><figure class='sc-fig'><img class='sc-img' src='img/iteration.webp' alt='A prompt, Create a labeled diagram of a plant cell showing major organelles. Educational style, leads to a rough draft with a few labels. After one modification the image improves. After another it is a final image with a clear plant cell and eight labels.' width='1600' height='625'><figcaption>Start with a clear prompt, then modify and repeat until the image is right.</figcaption></figure><figure class='sc-fig'><img class='sc-img' src='img/bias.webp' alt='The prompt Create an illustration of a scientist produces four illustrations. All four show a man in a white lab coat holding glassware.' width='1600' height='907'><figcaption>One prompt, four results, and they all look alike. Notice it, then change the prompt or the tool.</figcaption></figure>",
         items: [
           { text: "The first image has the wrong style and unreadable labels.", answer: "Refine the prompt and iterate", feedback: "Be more specific about style, parts, and layout, then improve it step by step." },
           { text: "She isn’t sure whether the poster needs to say AI helped.", answer: "Disclose that AI was used", feedback: "When in doubt, disclose. Trust depends on transparency." },
