@@ -1,49 +1,45 @@
-/* Course 3 · Module 2 · Lecture 2.3: Practice. Fictional examples. */
+/* Course 3 · Module 2 · Lecture 2.3: Practicing Your Presentation
+   Source: Course III Ungraded Assessments doc. Fictional examples. */
 window.LECTURE = {
   id: "c3/m2/l2-3",
   activities: [
     {
       title: "Activity 1: Practice like the real thing",
-      meta: "Optional · About 1 minute · Select all that apply",
-      instructions: "A fictional postdoc will give a 15-minute talk in a lecture hall next week, standing at a lectern with a clicker and slides.",
+      meta: "Optional · About 2 minutes · Select all that apply",
+      instructions: "A fictional scientist will stand and present with slides to 40 people next week.",
       steps: [{
         type: "multi",
-        prompt: "Select every practice choice that matches the real presentation.",
+        prompt: "Select the four practice steps that match the real presentation.",
         retryFeedback: "Review the notes, adjust your selections and check again.",
-        correctFeedback: "Practice should look like the real thing: your slides, your setup, your body, and an audience.",
+        correctFeedback: "Practice the way you will present: with an audience, standing, with the slides, and with real gestures.",
         options: [
-          { text: "Stand up and use the clicker, if she’ll do that on the day", correct: true, feedback: "Stand if you’ll stand. It changes how you move and breathe." },
-          { text: "Practice with her real slides", correct: true, feedback: "You need to know what each slide looks like and when it comes." },
-          { text: "Practice her gestures", correct: true, feedback: "Gestures feel different when you actually do them." },
-          { text: "Run the talk for a friendly mock audience", correct: true, feedback: "A mock audience makes it feel real and gives you feedback." },
-          { text: "Read the script silently at her desk, several times", feedback: "Silent reading doesn’t test timing, voice, or movement." }
+          { text: "Recruit a small mock audience.", correct: true, feedback: "Speaking to real people is different from speaking to an empty room." },
+          { text: "Stand while you practice.", correct: true, feedback: "She will be standing, so practice standing." },
+          { text: "Run through the slides as you speak.", correct: true, feedback: "Practice with the slides, so the timing and clicks are familiar." },
+          { text: "Use the gestures you plan to use.", correct: true, feedback: "Real gestures should feel natural before you’re in front of people." },
+          { text: "Read the script aloud while seated.", feedback: "That doesn’t match standing, presenting with slides, and speaking naturally." },
+          { text: "Rehearse only in your head.", feedback: "Practicing silently skips the speaking, the timing, and the gestures." }
         ]
       }],
-      completion: "<p>Use your real slides, stand if you’ll stand, practice your gestures, and try it on a mock audience.</p>"
+      completion: "<p>Practice the way you will present: with an audience, standing, with your slides, and with your gestures. Record yourself, too.</p>"
     },
     {
       title: "Activity 2: How much is enough?",
-      meta: "Optional · About 2 minutes · Sorting",
-      instructions: "There’s a sweet spot between too little and too much practice. Sort each effect.",
+      meta: "Optional · About 1 minute · Scenario",
+      instructions: "A fictional speaker has rehearsed her talk 20 times. Now it sounds flat and stiff, as though she were reciting.",
       steps: [{
-        type: "sort",
-        poolLabel: "Effects",
-        categories: [
-          { id: "little", label: "Too little practice" },
-          { id: "sweet", label: "Sweet spot" },
-          { id: "much", label: "Too much practice" }
-        ],
-        retryFeedback: "Think about how the talk sounds and feels to the audience.",
-        cards: [
-          { category: "little", text: "Lots of filler words and lost places", feedback: "Without practice you search for words and the audience notices." },
-          { category: "little", text: "Rough pacing, and you run out of time", feedback: "Practice is how you learn how long the talk really takes." },
-          { category: "sweet", text: "Smoother delivery and more confidence", feedback: "Enough practice lets you relax and engage your audience." },
-          { category: "sweet", text: "Keeps the audience engaged and builds trust", feedback: "A prepared speaker is easier to trust and follow." },
-          { category: "much", text: "Sounds rehearsed and stiff", feedback: "Over-practicing can flatten a talk." },
-          { category: "much", text: "Feels less authentic", feedback: "A talk that sounds memorized feels less genuine." }
+        type: "choice",
+        prompt: "What should she do?",
+        shuffle: true,
+        retryFeedback: "Too much practice can sound stiff. What would loosen her up?",
+        options: [
+          { text: "Loosen up: talk it through in her own words, then record herself once and listen.", correct: true, feedback: "That keeps the talk natural and gives her one useful check." },
+          { text: "Rehearse 10 more times to be safe.", feedback: "More rehearsal makes the talk stiffer, not better." },
+          { text: "Memorize it word for word.", feedback: "A memorized talk sounds recited. Practice the ideas, not the exact words." },
+          { text: "Stop practicing and don’t look at it again.", feedback: "Some practice is useful. The goal is polished but natural." }
         ]
       }],
-      completion: "<p>How much to practice depends on the stakes and your experience: more for early talks and high stakes, less as you gain experience. Aim for the sweet spot.</p>"
+      completion: "<p>Too little practice means filler words and nerves, and too much sounds stiff. Aim for natural, and record yourself once.</p>"
     }
   ]
 };

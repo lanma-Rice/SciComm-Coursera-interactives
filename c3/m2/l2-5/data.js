@@ -1,54 +1,56 @@
-/* Course 3 · Module 2 · Lecture 2.5: Engaging Your Audience. Fictional examples. */
+/* Course 3 · Module 2 · Lecture 2.5: Engaging Your Audience
+   Source: Course III Ungraded Assessments doc. Fictional examples. */
 window.LECTURE = {
   id: "c3/m2/l2-5",
   activities: [
     {
       title: "Activity 1: Why should they care?",
       meta: "Optional · About 2 minutes · Matching",
-      instructions: "A fictional scientist is giving a talk about pollinators and wants to answer the audience’s silent question: <em>Why should I care?</em> Match each audience to the angle most likely to work.",
+      instructions: "A fictional ecologist will give a talk on a wetland restoration project to three different audiences. Match each audience to the angle most likely to make them care.",
       steps: [{
         type: "match",
-        options: ["It’s in the news", "It affects me", "I’m curious", "Shared interest"],
+        options: ["They have a stake in it", "They share an interest in it", "It’s in the news"],
         placeholder: "Choose an angle…",
-        retryFeedback: "Think about why this audience came and what they already care about.",
+        retryFeedback: "Think about what connects each audience to the topic: money or property, a hobby, or something they’re hearing about right now.",
         items: [
-          { text: "A town hall right after local news about bee decline", answer: "It’s in the news", feedback: "Connect to something the audience has just heard about." },
-          { text: "A farmers’ market crowd that buys local produce", answer: "It affects me", feedback: "Show how pollinators affect the food on their tables." },
-          { text: "A science-festival crowd who came to wander and explore", answer: "I’m curious", feedback: "Start from a puzzle or surprising fact to invite them in." },
-          { text: "A community garden club", answer: "Shared interest", feedback: "Build on something they already love and share with you." }
+          { text: "A county council that decides how to spend flood-control money.", answer: "They have a stake in it", feedback: "The council’s decisions and budget are affected, so open with what’s at stake for them." },
+          { text: "A club of amateur birders.", answer: "They share an interest in it", feedback: "Wetlands are where many of the birds they love live. Start from their shared interest." },
+          { text: "Readers of a local news site, after a week of flooding headlines.", answer: "It’s in the news", feedback: "The flooding is already in front of them. Connect your talk to what’s in the news." }
         ]
       }],
-      completion: "<p>Find the reason your specific audience cares: it’s in the news, it affects them, it’s curious, or it connects to a shared interest.</p>"
+      completion: "<p>Hook first, then relevance. Find what connects your audience to the topic: a stake, an interest, or the news.</p>"
     },
     {
       title: "Activity 2: Read the room",
-      meta: "Optional · About 2 minutes · Scenario",
-      instructions: "Ten minutes into a talk, a fictional speaker looks up. A few people have their eyes closed, several are on their phones, and one is scowling at the screen.",
+      meta: "Optional · About 3 minutes · Scenario, 2 steps",
+      instructions: "The same ecologist is twelve minutes into a talk. Her main message: <strong>restored wetlands soak up floodwater.</strong>",
       steps: [
         {
-          type: "choice", heading: "1. What is the room saying?",
-          prompt: "What do these signals most likely mean?",
+          type: "choice",
+          heading: "1. People are checking phones",
+          prompt: "Several people are checking their phones. What should she do?",
           shuffle: true,
-          retryFeedback: "Compare the cues: eye contact and nodding on one end, phones and closed eyes on the other.",
+          retryFeedback: "Think about what brings an audience back, and what doesn’t.",
           options: [
-            { text: "She’s losing part of the audience. Some are bored and at least one is confused.", correct: true, feedback: "Eyes closed and phones suggest people are drifting. A scowl can mean confusion." },
-            { text: "The audience is deeply engaged.", feedback: "Engaged audiences make eye contact and nod." },
-            { text: "Nothing. Audience behavior says nothing about the talk.", feedback: "It’s feedback. Reading the room lets you adjust." }
+            { text: "Tell a short story about a flooded street, or ask them to do something.", correct: true, feedback: "An anecdote or an activity re-engages people. Watch the room and adjust." },
+            { text: "Speed up to finish sooner.", feedback: "Speeding up loses more of the audience. It doesn’t fix why they’re bored." },
+            { text: "Keep going exactly as planned.", feedback: "The room is telling you something. Watch and adjust." }
           ]
         },
         {
-          type: "choice", heading: "2. What should she do next?",
-          prompt: "Which adjustment is most likely to bring them back?",
+          type: "choice",
+          heading: "2. Use a prop",
+          prompt: "She wants to add a prop or demonstration. Which one supports her main message?",
           shuffle: true,
-          retryFeedback: "Think about moving people from passive listening to active participation.",
+          retryFeedback: "A prop should help prove or explain the message, not just entertain.",
           options: [
-            { text: "Pause and ask them a question, or invite a quick vote or discussion.", correct: true, feedback: "Interaction turns passive listeners into participants." },
-            { text: "Speak louder and keep going exactly as planned.", feedback: "Volume alone doesn’t change what’s happening in the room." },
-            { text: "Stop and ask people to put their phones away.", feedback: "Scolding adds tension. Giving them something to do works better." }
+            { text: "Pour water into a tray with a sponge and one without, to show how a wetland soaks it up.", correct: true, feedback: "The demo shows her message in action." },
+            { text: "Juggle three balls and then give a talk about wetlands.", feedback: "That is a gimmick. It doesn’t connect to the message." },
+            { text: "Hand out a prop that is passed around while she keeps talking.", feedback: "A distraction. People will look at the object, not at her." }
           ]
         }
       ],
-      completion: "<p>Watch eye contact, posture, and phones. When you’re losing them, invite participation: a question, a vote, or a short discussion.</p>"
+      completion: "<p>Watch the room and adjust. Questions, stories, and demonstrations keep people engaged, as long as they serve your message.</p>"
     }
   ]
 };
