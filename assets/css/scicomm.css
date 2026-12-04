@@ -741,3 +741,8 @@ body {
 .sc-c3card ul { margin: .35rem 0 0; padding-left: 1.1rem; font-size: .9rem; }
 .sc-c3card ul li { margin: .15rem 0; }
 .sc-c3cards--two { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+/* Picture options (inline SVG illustrations) */
+.sc-setup { display: inline-flex; flex-direction: column; gap: .4rem; align-items: flex-start; }
+.sc-setup svg { width: min(100%, 340px); height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.sc-setup-cap { font-weight: 700; }
