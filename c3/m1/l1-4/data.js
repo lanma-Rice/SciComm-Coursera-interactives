@@ -19,7 +19,7 @@ window.LECTURE = {
           { category: "pod", text: "Let your personality come through. Relax and have fun.", feedback: "Podcasts are informal, so a good guest sounds like themselves." },
           { category: "pod", text: "The conversation may run an hour or more, with room to go where it leads.", feedback: "Episodes vary a lot in length and aren’t tied to a short news slot." },
           { category: "both", text: "Prepare a few talking points beforehand.", feedback: "Talking points help in any interview, whatever the format." },
-          { category: "both", text: "Use plain language and explain any jargon.", feedback: "Your listeners and readers are not experts, in either format." }
+          { category: "both", text: "Ask what the format will be before you agree.", feedback: "Whether it’s a news story or a podcast, find out what kind of conversation it will be and how long it will last." }
         ]
       }],
       completion: "<p>Both are interviews and both call for talking points. A news interview rewards short, quotable answers. A podcast rewards personality, flexibility and clear spoken descriptions.</p>"

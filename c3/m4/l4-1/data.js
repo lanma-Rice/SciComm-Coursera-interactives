@@ -68,7 +68,7 @@ window.LECTURE = {
           retryFeedback: "Think about when and where the light falls.",
           options: [
             { text: "Shoot at golden hour, or move so the light falls on the lichen from the side.", correct: true, feedback: "Soft, angled light shows texture. Lighting changes the story." },
-            { text: "Wait for the middle of the day, when the sun is highest.", feedback: "Midday light is harsh and flat." },
+            { text: "Wait for the middle of the day, when the sun is highest.", feedback: "The midday sun is high overhead. Golden hour, when the sun is low and lights the subject from the side, is better." },
             { text: "Keep the sun behind the rock, but zoom in.", feedback: "Zooming doesn’t fix the light. A backlit subject stays dark." }
           ]
         },

@@ -15,7 +15,7 @@ window.LECTURE = {
         options: [
           { text: "Hold the phone upright, in 9:16.", correct: true, feedback: "Short videos are watched on phones, so shoot vertical." },
           { text: "Put the light in front of her face.", correct: true, feedback: "Light the subject from the front so the face is clear." },
-          { text: "Place the camera a bit above eye level and a little farther away, about an arm’s length or more.", correct: true, feedback: "A slightly high, slightly distant camera is flattering and gives room to frame." },
+          { text: "Place the camera a bit above eye level and a bit farther than arm’s length.", correct: true, feedback: "Holding the camera at arm’s length can exaggerate facial features. A bit more distance, and a slightly higher camera, looks more natural." },
           { text: "Add captions.", correct: true, feedback: "Many people watch with the sound off, and captions make the video accessible." },
           { text: "Sit with a bright window behind her.", feedback: "A bright window behind the subject leaves the face dark." },
           { text: "Rely on the phone’s built-in microphone in a loud hall.", feedback: "In a noisy place, use a separate microphone close to the speaker." }

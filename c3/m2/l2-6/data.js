@@ -12,9 +12,9 @@ var BAD_SLIDE = '<figure class="sc-fig"><div class="sc-slide sc-slide--bad" aria
 var GOOD_SLIDE = '<figure class="sc-fig"><div class="sc-slide sc-slide--good" aria-hidden="true">' +
   '<div class="sc-slide-title">Native flowers feed city bees</div>' +
   '<div class="sc-slide-imgs"><span class="sc-slide-img sc-slide-img--big">one large photo of a bee on a flower</span></div>' +
-  '<div class="sc-slide-cap">A bee visits a native aster.</div></div>' +
+  '<div class="sc-slide-cap">A bee visits a native aster. Photo credit: a fictional photographer.</div></div>' +
   '<figcaption>The clean version.</figcaption>' +
-  '<p><strong>Description of the revision:</strong> dark text on a light background. A short title states the message, one large photo fills most of the slide, and the caption is a few words.</p></figure>';
+  '<p><strong>Description of the revision:</strong> dark text on a light background. A short title states the message, one large photo fills most of the slide, and the caption is short and credits the photographer.</p></figure>';
 
 window.LECTURE = {
   id: "c3/m2/l2-6",
@@ -55,7 +55,7 @@ window.LECTURE = {
             { text: "Too many bullet points in small type.", correct: true, feedback: "A slide should support you, not replace you. Use little text." },
             { text: "Three small images instead of one large one.", correct: true, feedback: "One large image is easier to see than three small ones." },
             { text: "Red text on a green background.", correct: true, feedback: "Red and green are hard to tell apart for many viewers, and the contrast is poor." },
-            { text: "A long caption under the photos.", correct: true, feedback: "A long caption is more reading. Keep captions short." },
+            { text: "A long caption under the photos.", correct: true, feedback: "A long caption is more reading. Keep it short, such as the photo credit." },
             { text: "The slide has a title.", feedback: "A title is fine. It tells viewers the message." }
           ]
         },
@@ -66,7 +66,7 @@ window.LECTURE = {
           shuffle: true,
           retryFeedback: "Think about one message per slide, little text, one large image, and readable contrast.",
           options: [
-            { text: "A short title that states one message, one large photo, a caption of a few words, and dark text on a light background.", correct: true, feedback: "One message, one large image, readable contrast, and room to breathe." },
+            { text: "A short title that states one message, one large photo, a short caption with the photo credit, and dark text on a light background.", correct: true, feedback: "One message, one large image, readable contrast, and room to breathe." },
             { text: "Keep the six bullets but shrink the font so they all fit, and make the photos bigger.", feedback: "Smaller text is harder to read from the back row." },
             { text: "Split the bullets into two columns and keep the red-on-green title.", feedback: "That is still too much text, and the color pair is still hard to read." }
           ],

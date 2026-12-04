@@ -20,12 +20,12 @@ window.LECTURE = {
           { category: "visual", text: "B-roll of the lab bench and its glassware", feedback: "B-roll is footage, so it’s visual." },
           { category: "visual", text: "A close-up camera angle on a sample tube", feedback: "A camera angle is part of what viewers see." }
         ],
-        reveal: "<h3 class='sc-step-heading'>A two-column script</h3><table class='sc-c3table'><caption>Excerpt from a fictional dual-column script</caption><thead><tr><th scope='col'>Visuals</th><th scope='col'>Audio</th></tr></thead><tbody>" +
-          "<tr><td>Close-up of a sample tube</td><td>Sound of water being poured. Narration: “Every drop tells a story.”</td></tr>" +
-          "<tr><td>B-roll of the lab bench and glassware</td><td>Soft, curious music</td></tr>" +
-          "<tr><td>Graph of nitrate levels on screen</td><td>Narration: “This one has doubled in a year.”</td></tr></tbody></table>"
+        reveal: "<h3 class='sc-step-heading'>A two-column script</h3><table class='sc-c3table'><caption>Excerpt from a fictional dual-column script</caption><thead><tr><th scope='col'>Audio</th><th scope='col'>Visuals</th></tr></thead><tbody>" +
+          "<tr><td>Sound of water being poured. Narration: “Every drop tells a story.”</td><td>Close-up of a sample tube</td></tr>" +
+          "<tr><td>Soft, curious music</td><td>B-roll of the lab bench and glassware</td></tr>" +
+          "<tr><td>Narration: “This one has doubled in a year.”</td><td>Graph of nitrate levels on screen</td></tr></tbody></table>"
       }],
-      completion: "<p>A dual-column script lists the visuals and the audio side by side, so the two work together.</p>"
+      completion: "<p>A dual-column script lists the audio on the left and the visuals on the right, so the two work together.</p>"
     },
     {
       title: "Activity 2: Short, long, or both?",
