@@ -41,7 +41,7 @@ window.LECTURE = {
           { text: "Anyway,", correct: true, after: " ", feedback: "A filler transition. With the tangent gone, you don’t need it." },
           { text: "next time you see a bee, remember she’s working hard.", lead: "Keep this one.", feedback: "This is the closing message. It stays." }
         ],
-        reveal: "<h3 class='sc-step-heading'>Tight and engaging</h3><blockquote>“A honeybee visits about 2,000 flowers in a day. She carries pollen on her legs, and that pollen feeds the whole hive. Next time you see a bee, remember she’s working hard.”</blockquote><p>Removing pauses, filler and the tangent keeps the momentum, and the hook and the closing message are untouched.</p>"
+        reveal: "<h3 class='sc-step-heading'>Tight and engaging</h3><blockquote>“A honeybee visits about 2,000 flowers in a day. She carries pollen on her legs, and that pollen feeds the whole hive. Next time you see a bee, remember she’s working hard.”</blockquote><p>Removing pauses, filler and the tangent keeps the momentum, and the hook and the closing message are untouched.</p><figure class='sc-fig'><img class='sc-img' src='img/raw-vs-edited.webp' alt='Top row, Raw footage: a speaker in a brown jacket in several clips, with the clips marked Pause, um and um between them, each marked for a cut with scissors. Bottom row, Edited, tight and engaging: the same four speaker clips run back to back with no pauses or fillers.' width='1600' height='668' style='max-width:1000px'><figcaption>Cut the pause and the ums, and what is left is tight and engaging.</figcaption></figure>"
       }],
       completion: "<p>Edit tightly. Cut the pauses, filler words and tangents, and keep what delivers the message.</p>"
     }
