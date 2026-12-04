@@ -746,3 +746,8 @@ body {
 .sc-setup-img { display: block; width: min(100%, 360px); height: auto; border-radius: 8px; border: 1px solid var(--line); }
 .sc-fig { margin: .5rem 0 1rem; }
 .sc-fig figcaption { margin-top: .4rem; font-size: .95rem; }
+
+/* Lesson images */
+.sc-img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+.sc-c3card .sc-img { margin: .4rem 0; }
+.sc-fig .sc-img { margin: .25rem 0; }

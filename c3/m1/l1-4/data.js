@@ -9,6 +9,7 @@ window.LECTURE = {
       instructions: "You’ve been invited to be interviewed by a journalist for a news story, and also to be a guest on a podcast. Sort each statement by the situation it fits best. Preparing talking points helps in both, so it isn’t on the list.",
       steps: [{
         type: "sort",
+        figure: "<figure class='sc-fig'><img class='sc-img' src='img/podcast-covers.webp' alt='Four fictional podcast cover images: The Daily, Story Bound, A Curious Conversation and The Science Daily.' width='1200' height='276'></figure>",
         poolLabel: "Statements",
         categories: [{ id: "news", label: "News interview" }, { id: "pod", label: "Podcast guest" }],
         retryFeedback: "Think about who is listening and how your words will be used afterward.",
@@ -45,7 +46,7 @@ window.LECTURE = {
           ]},
           " and every few seconds it measures how cloudy the water is."
         ],
-        reveal: "<h3 class='sc-step-heading'>The audio-friendly version</h3><blockquote><p>My favorite gadget is the water sensor. Picture a thin arm reaching out over the tank, like a desk lamp. It sits on a small arm over the tank. It’s about the size of your thumb, and every few seconds it measures how cloudy the water is.</p></blockquote><ul class='sc-checklist'><li>Describe shapes with familiar comparisons.</li><li>Give size in words, not gestures.</li><li>Never rely on “this” or “here” to point at something.</li></ul>"
+        reveal: "<h3 class='sc-step-heading'>The audio-friendly version</h3><blockquote><p>My favorite gadget is the water sensor. Picture a thin arm reaching out over the tank, like a desk lamp. It sits on a small arm over the tank. It’s about the size of your thumb, and every few seconds it measures how cloudy the water is.</p></blockquote><ul class='sc-checklist'><li>Describe shapes with familiar comparisons.</li><li>Give size in words, not gestures.</li><li>Never rely on “this” or “here” to point at something.</li></ul><figure class='sc-fig'><img class='sc-img' src='img/comparison.webp' alt='Two panels. On the left, In a presentation (visual): a presenter gestures at a line graph and says As you can see in this graph. On the right, In a podcast (audio): a man with headphones at a microphone says the treatment group reduced symptoms significantly within 4 weeks while the control group barely changed.' width='1200' height='445'><figcaption>In a presentation you can point at the graph. In a podcast, say what it shows.</figcaption></figure>"
       }],
       completion: "<p>If listeners can’t see it, describe it. Use comparisons and clear descriptions instead of pointing.</p>"
     }
