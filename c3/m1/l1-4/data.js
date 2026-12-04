@@ -1,6 +1,53 @@
 /* Course 3 · Module 1 · Lecture 1.4: Podcasts
-   Titles come from assets/js/catalog.js. Add activities below (see README for each type's fields). */
+   Source: Course III Ungraded Assessments doc. Scenarios and people are fictional. */
 window.LECTURE = {
   id: "c3/m1/l1-4",
-  activities: []
+  activities: [
+    {
+      title: "Activity 1: News interview or podcast?",
+      meta: "Optional · About 2 minutes · Sorting",
+      instructions: "You’ve been invited to be interviewed by a journalist for a news story, and also to be a guest on a podcast. Sort each statement by the situation it fits best. Preparing talking points helps in both, so it isn’t on the list.",
+      steps: [{
+        type: "sort",
+        poolLabel: "Statements",
+        categories: [{ id: "news", label: "News interview" }, { id: "pod", label: "Podcast guest" }],
+        retryFeedback: "Think about who is listening and how your words will be used afterward.",
+        cards: [
+          { category: "news", text: "Keep answers short so your exact words can be used as quotes or clips.", feedback: "Short, complete sentences become soundbites and quotes in a news story." },
+          { category: "news", text: "Everything you say is on the record unless you clearly say it isn’t.", feedback: "With a journalist, only say what you’d be comfortable sharing publicly." },
+          { category: "news", text: "Ask whether you’ll see a draft and when the story will be published.", feedback: "Journalists sometimes share a draft, but often don’t. Ask if it matters to you." },
+          { category: "pod", text: "Let your personality come through. Relax and have fun.", feedback: "Podcasts are informal, so a good guest sounds like themselves." },
+          { category: "pod", text: "The conversation may run an hour or more, with room to go where it leads.", feedback: "Episodes vary a lot in length and aren’t tied to a short news slot." },
+          { category: "pod", text: "Many listeners can’t watch a screen, so you can’t count on visuals.", feedback: "Podcasts are designed so you don’t miss much if you’re not watching." }
+        ]
+      }],
+      completion: "<p>Both are interviews and both call for talking points. A news interview rewards short, quotable answers. A podcast rewards personality, flexibility and clear spoken descriptions.</p>"
+    },
+    {
+      title: "Activity 2: Describe it, don’t show it",
+      meta: "Optional · About 2 minutes · Click and replace",
+      instructions: "A fictional guest, Dr. Nia Brooks, is describing her lab’s water sensor on an audio-only podcast. Listeners are driving or exercising, so they can’t see anything. Select each highlighted phrase and choose the wording that works for someone who can only hear her.",
+      steps: [{
+        type: "revise",
+        retryFeedback: "Ask what a listener who can’t see anything would need to picture it. Which wording paints a picture with words?",
+        segments: [
+          "My favorite gadget is the water sensor. ",
+          { text: "As you can see here,", prompt: "1. Replace the first phrase with:", options: [
+            { text: "picture a thin arm reaching out over the tank, like a desk lamp,", correct: true, feedback: "It describes the shape with a familiar comparison, so listeners can imagine it without seeing it." },
+            { text: "as you can see on the screen,", feedback: "Audio-only listeners have no screen. Anything you point to has to be described." },
+            { text: "look at this part,", feedback: "Listeners can’t look at anything. Describe what it is and what it looks like." }
+          ]},
+          " it sits on a small arm over the tank. ",
+          { text: "It’s about this big,", prompt: "2. Replace the second phrase with:", options: [
+            { text: "It’s about the size of your thumb,", correct: true, feedback: "A familiar comparison gives listeners the size without a gesture." },
+            { text: "It’s about this big, as I’m showing you,", feedback: "Gestures don’t carry over audio. Put the size into words." },
+            { text: "It’s pretty small,", feedback: "“Small” is vague. A familiar comparison is much easier to picture." }
+          ]},
+          " and every few seconds it measures how cloudy the water is."
+        ],
+        reveal: "<h3 class='sc-step-heading'>The audio-friendly version</h3><blockquote><p>My favorite gadget is the water sensor. Picture a thin arm reaching out over the tank, like a desk lamp. It sits on a small arm over the tank. It’s about the size of your thumb, and every few seconds it measures how cloudy the water is.</p></blockquote><ul class='sc-checklist'><li>Describe shapes with familiar comparisons.</li><li>Give size in words, not gestures.</li><li>Never rely on “this” or “here” to point at something.</li></ul>"
+      }],
+      completion: "<p>If listeners can’t see it, describe it. Use comparisons and clear descriptions instead of pointing.</p>"
+    }
+  ]
 };

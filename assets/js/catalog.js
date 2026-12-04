@@ -91,11 +91,11 @@ window.CATALOG =
       "title": "Fundamentals of Oral and Visual Science Communication",
       "modules": [
         { "id": "m1", "number": 1, "title": "Oral Modes", "lectures": [
-          { "id": "l1-1", "number": "1.1", "video": "A01", "status": "todo", "title": "The Elevator Pitch" },
-          { "id": "l1-2", "number": "1.2", "video": "A02", "status": "todo", "title": "Oral Presentations" },
-          { "id": "l1-3", "number": "1.3", "video": "A03", "status": "todo", "title": "Being Interviewed" },
-          { "id": "l1-4", "number": "1.4", "video": "A04", "status": "todo", "title": "Podcasts" },
-          { "id": "l1-5", "number": "1.5", "video": "A05", "status": "todo", "title": "Speaking with Children" }
+          { "id": "l1-1", "number": "1.1", "video": "A01", "status": "ready", "title": "The Elevator Pitch" },
+          { "id": "l1-2", "number": "1.2", "video": "A02", "status": "ready", "title": "Oral Presentations" },
+          { "id": "l1-3", "number": "1.3", "video": "A03", "status": "ready", "title": "Being Interviewed" },
+          { "id": "l1-4", "number": "1.4", "video": "A04", "status": "ready", "title": "Podcasts" },
+          { "id": "l1-5", "number": "1.5", "video": "A05", "status": "ready", "title": "Speaking with Children" }
         ]},
         { "id": "m2", "number": 2, "title": "Presentation Essentials", "lectures": [
           { "id": "l2-1", "number": "2.1", "video": "B01", "status": "todo", "title": "Crafting Your Message" },
