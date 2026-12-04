@@ -28,6 +28,7 @@ window.LECTURE = {
         {
           type: "choice",
           heading: "1. People are checking phones",
+          reveal: "<p>Watch the room. Eye contact and nodding mean you have them. Phones, glazed looks, sleepy eyes or frowns mean change something.</p><figure class='sc-fig'><img class='sc-img' src='img/read-the-room.webp' alt='Six audience members, labeled eye contact, nodding, distracted, sleepy or eyes closed, confused or scowling, and on phone.' width='1400' height='588'><figcaption>Audience cues. Eye contact and nodding are good signs. The rest mean adjust.</figcaption></figure>",
           prompt: "Several people are checking their phones. What should she do?",
           shuffle: true,
           retryFeedback: "Think about what brings an audience back, and what doesn’t.",

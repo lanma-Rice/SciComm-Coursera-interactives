@@ -48,6 +48,7 @@ window.LECTURE = {
         {
           type: "choice",
           heading: "2. The slot just got shorter",
+          reveal: "<p>Rank your points, and when time is short, cut from the bottom.</p><figure class='sc-fig'><img class='sc-img' src='img/too-much-to-cover.webp' alt='A clock with two exclamation marks above a list titled Too much to cover. High priority, high priority, medium priority and low priority items are kept. A scissors line cuts off the lowest-priority item.' width='720' height='1407' style='max-width:360px'><figcaption>Keep the high-priority points and cut the lowest first.</figcaption></figure>",
           prompt: "Her 20-minute slot is cut to 10. Her outline is: the hook, who she is, the evidence, three extra facts about the borer’s history, and a call to action that returns to the hook. What should she cut?",
           shuffle: true,
           retryFeedback: "Cut from the bottom of the pyramid, and protect the opening and the ending.",

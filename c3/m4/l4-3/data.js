@@ -23,7 +23,7 @@ window.LECTURE = {
         reveal: "<h3 class='sc-step-heading'>A two-column script</h3><table class='sc-c3table'><caption>Excerpt from a fictional dual-column script</caption><thead><tr><th scope='col'>Audio</th><th scope='col'>Visuals</th></tr></thead><tbody>" +
           "<tr><td>Sound of water being poured. Narration: “Every drop tells a story.”</td><td>Close-up of a sample tube</td></tr>" +
           "<tr><td>Soft, curious music</td><td>B-roll of the lab bench and glassware</td></tr>" +
-          "<tr><td>Narration: “This one has doubled in a year.”</td><td>Graph of nitrate levels on screen</td></tr></tbody></table>"
+          "<tr><td>Narration: “This one has doubled in a year.”</td><td>Graph of nitrate levels on screen</td></tr></tbody></table><figure class='sc-fig'><img class='sc-img' src='img/dual-column-script.webp' alt='A two-column script with Audio on the left and Visual on the right. Rows pair narration, on-camera lines, music and a sound effect with a wide reef shot, presenters on a beach, a map, B-roll of a scientist at a microscope, and a coral close-up.' width='1400' height='650'><figcaption>Another example: audio on the left, the matching visual on the right.</figcaption></figure>"
       }],
       completion: "<p>A dual-column script lists the audio on the left and the visuals on the right, so the two work together.</p>"
     },
