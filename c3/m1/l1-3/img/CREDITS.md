@@ -8,4 +8,4 @@ Stock photos from Envato Elements, resized for the web. Check license terms befo
 | setup-dim.jpg | https://app.envato.com/photos/1a2ca251-54be-4c03-8611-0ae6c248e151 |
 | setup-window.jpg | https://app.envato.com/photos/18c963c8-b7f9-4146-be50-1c942fa7b00f |
 | ringlight.jpg | https://app.envato.com/photos/fd5b5dd1-509b-43a1-95dd-fb2661544822 |
-| setup-good.jpg | (item ID needed) |
+| setup-good.jpg | https://app.envato.com/photos/15cb60d0-f2cc-4723-a99c-0225c30d91f9 |
