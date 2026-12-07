@@ -4,25 +4,35 @@ window.LECTURE = {
   id: "c3/m2/l2-4",
   activities: [
     {
-      title: "Activity 1: Stress the right word",
-      meta: "Optional · About 2 minutes · Matching",
-      instructions: "A fictional scientist says: <strong>“We tested the new filter in three rivers, not one.”</strong> Where she puts the stress changes what listeners hear. Three listeners each have a question. Match each to the version with the stress that answers it. The stressed word is in capitals.",
+      title: "Activity 1: Tighten the delivery",
+      meta: "Optional · About 3 minutes · Click and replace",
+      instructions: "A fictional scientist, Dr. Rosa Vega, is opening a talk on a coral reef survey. Her first minute has three delivery problems. Select each highlighted phrase and choose the replacement that fixes it. Square brackets show what she does, not what she says.",
       steps: [{
-        type: "match",
-        options: [
-          "We tested the new filter in THREE rivers, not one.",
-          "We tested the NEW filter in three rivers, not one.",
-          "We tested the new filter in three RIVERS, not one."
+        type: "revise",
+        retryFeedback: "Ask what each habit does to the audience. Then pick the version that gives them room to listen.",
+        segments: [
+          "[Rosa walks to the lectern with three pages of notes.]\n",
+          { text: "“Um, so, like, uh, today I’m going to talk about our reef survey.", prompt: "1. Replace the opening with:", options: [
+            { text: "[Pause. Look at the back row.] Today I’m going to talk about our reef survey.", correct: true, feedback: "A pause replaces the fillers. It gives her a moment to collect her thoughts and starts the talk with only the words she wants." },
+            { text: "Uh, so, today I’m going to talk about our reef survey.", feedback: "Still full of fillers. Pausing instead of saying “uh” or “um” is the fix." },
+            { text: "Like, today I’m going to talk about, um, our reef survey.", feedback: "The fillers just moved around. Try pausing instead of filling the silence." }
+          ]},
+          "”\n[Her voice is quiet. The people in the back row lean forward.]\n“Over two summers we surveyed forty reefs and found that ",
+          { text: "sixty percent of the coral was bleached and that means the whole region is at risk so we recommend monitoring every site", prompt: "2. Replace the rushed sentence with:", options: [
+            { text: "sixty percent of the coral was bleached. [Pause.] That puts the whole region at risk. [Pause.] So we recommend monitoring every site.", correct: true, feedback: "Pauses after the key number and between ideas slow her down, emphasize the point, and give the audience time to think about it." },
+            { text: "sixty percent of the coral was bleached and that means the whole region is at risk so we recommend monitoring every site, and we’d like to explain why.", feedback: "Adding more words makes it faster, not slower. Break it up with pauses." },
+            { text: "sixty percent of the coral was bleached, which is a lot, and the whole region is at risk, so monitoring every site is what we recommend.", feedback: "It’s still one breathless sentence. Pauses are what slow the pace." }
+          ]},
+          ".”\n",
+          { text: "[She turns to the page and reads the next paragraph word for word.]", prompt: "3. Replace the notes habit with:", options: [
+            { text: "[She glances at one line of her notes, then looks up and tells the audience what she found.]", correct: true, feedback: "Notes are a reference to glance at, not a script to read. Looking up keeps her delivery natural and connected to the audience." },
+            { text: "[She flips to page two and keeps reading.]", feedback: "Flipping between pages distracts her and the audience, and can be noisy near a sensitive microphone. Minimize notes, and don’t read from them." },
+            { text: "[She reads faster to get through the page.]", feedback: "Reading faster makes the pacing problem worse and sounds like a script." }
+          ]}
         ],
-        placeholder: "Choose the stress…",
-        retryFeedback: "Find the word the listener is wondering about. That is the word to stress.",
-        items: [
-          { text: "A listener wonders: “Wasn’t one river enough to prove it?”", answer: "We tested the new filter in THREE rivers, not one.", feedback: "Stressing “three” answers the doubt about the number of tests." },
-          { text: "A listener asks: “Did you test the old filter?”", answer: "We tested the NEW filter in three rivers, not one.", feedback: "Stressing “new” says which filter was tested." },
-          { text: "A listener asks: “Was that in lakes, too?”", answer: "We tested the new filter in three RIVERS, not one.", feedback: "Stressing “rivers” says what kind of water was tested." }
-        ]
+        reveal: "<h3 class='sc-step-heading'>The improved delivery</h3><ul><li><strong>Pause instead of “um” and “uh.”</strong> Everyone uses fillers. Practice swaps them for silence.</li><li><strong>Pause after key points.</strong> Slowing down emphasizes what matters and lets the audience reflect.</li><li><strong>Glance at notes, don’t read them.</strong> Keep them to one page at most.</li></ul>"
       }],
-      completion: "<p>Emphasis changes meaning. Stress the word that carries the point your listener is wondering about.</p>"
+      completion: "<p>Pause instead of filling the silence, slow down after key points, and treat notes as a glance, not a script.</p>"
     },
     {
       title: "Activity 2: Streamed talk check",
